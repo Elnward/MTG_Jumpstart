@@ -11,6 +11,8 @@ Mobile Sortierhilfe für einen **Magic: The Gathering Jumpstart Cube**: QR-Code 
 ## Enthalten
 
 - 51 **Magic: The Gathering | Marvel Super Heroes Jumpstart** Halfdecks
+- 66 **Magic: The Gathering | Avatar: The Last Airbender Jumpstart** Pakete aus 46 Themen
+- insgesamt **117** aufrufbare Jumpstart-Halfdecks/Paketvarianten
 - Gruppierung in **Rot → Blau → Weiß → Schwarz → Grün → Mehrfarbig**
 - echte Mana-Symbole aus dem lokalen Mana-Font
 - Suche auf der Übersichtsseite
@@ -20,7 +22,7 @@ Mobile Sortierhilfe für einen **Magic: The Gathering Jumpstart Cube**: QR-Code 
 - druckbare QR-Proxy-Karte unter `proxy.html`
 - JSON-basierte Datenhaltung für spätere eigene Decks
 
-Die Marvel-Halfdecks haben jeweils 20 Karten. Basic-Land-Artworks bzw. Collector-Number-Varianten werden in der Bibliothek nach Kartenname zusammengefasst, weil das beim Zurücksortieren übersichtlicher ist.
+Die Marvel- und Avatar-Halfdecks haben jeweils 20 Karten. Bei Avatar werden Themen mit mehreren möglichen Paketlisten als getrennte Varianten wie `Gliding (1)` und `Gliding (2)` geführt. Basic-Land-Artworks bzw. Collector-Number-Varianten werden in der Bibliothek nach Kartenname zusammengefasst, weil das beim Zurücksortieren übersichtlicher ist.
 
 ## Eigenes Jumpstart-Halfdeck hinzufügen
 
@@ -62,6 +64,7 @@ Die Website kann mehrere Bibliotheksdateien zusammenführen. Neue Sammlungen kö
 ## Datenquellen
 
 - Marvel Super Heroes Jumpstart Booster Themes: `https://magic.wizards.com/en/news/announcements/marvel-super-heroes-jumpstart-booster-themes`
+- Avatar: The Last Airbender Jumpstart Booster Themes: `https://magic.wizards.com/en/news/announcements/avatar-the-last-airbender-jumpstart-booster-themes`
 - Jumpstart-Grundidee: `https://magic.wizards.com/en/news/announcements/introducing-jumpstart-new-way-play-magic-2020-02-20`
 - Jumpstart-Design: `https://magic.wizards.com/en/news/card-preview/behind-scenes-designing-jumpstart-2020-06-17`
 - Kartentypen: Scryfall Oracle Cards bulk data
