@@ -1,0 +1,106 @@
+{
+  "collection": "Magic: The Gathering | Avatar: The Last Airbender Jumpstart",
+  "setCode": "TLE",
+  "group": "M",
+  "source": "https://magic.wizards.com/en/news/announcements/avatar-the-last-airbender-jumpstart-booster-themes",
+  "decks": [
+    {
+      "id": "avatar-shrines",
+      "name": "Shrines",
+      "group": "M",
+      "colors": [
+        "W",
+        "U",
+        "B",
+        "R",
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Shrines“.",
+      "cards": [
+        {
+          "name": "Guru Pathik",
+          "qty": 1
+        },
+        {
+          "name": "Hei Bai, Forest Guardian",
+          "qty": 1
+        },
+        {
+          "name": "Raucous Audience",
+          "qty": 1
+        },
+        {
+          "name": "Saber-Tooth Moose-Lion",
+          "qty": 1
+        },
+        {
+          "name": "Walltop Sentries",
+          "qty": 1
+        },
+        {
+          "name": "Aang's Journey",
+          "qty": 1
+        },
+        {
+          "name": "Crescent Island Temple",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Island Plaza",
+          "qty": 1
+        },
+        {
+          "name": "Northern Air Temple",
+          "qty": 1
+        },
+        {
+          "name": "Southern Air Temple",
+          "qty": 1
+        },
+        {
+          "name": "The Spirit Oasis",
+          "qty": 1
+        },
+        {
+          "name": "Barrels of Blasting Jelly",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        },
+        {
+          "name": "White Lotus Hideout",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 1,
+          "type": "Land"
+        },
+        {
+          "name": "Island",
+          "qty": 1,
+          "type": "Land"
+        },
+        {
+          "name": "Swamp",
+          "qty": 1,
+          "type": "Land"
+        },
+        {
+          "name": "Mountain",
+          "qty": 1,
+          "type": "Land"
+        },
+        {
+          "name": "Forest",
+          "qty": 2,
+          "type": "Land"
+        }
+      ]
+    }
+  ]
+}
