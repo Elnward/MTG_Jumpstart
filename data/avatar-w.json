@@ -1,0 +1,918 @@
+{
+  "collection": "Magic: The Gathering | Avatar: The Last Airbender Jumpstart",
+  "setCode": "TLE",
+  "group": "W",
+  "source": "https://magic.wizards.com/en/news/announcements/avatar-the-last-airbender-jumpstart-booster-themes",
+  "decks": [
+    {
+      "id": "avatar-aang",
+      "name": "Aang",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Aang“.",
+      "cards": [
+        {
+          "name": "Aang, Airbending Master",
+          "qty": 1
+        },
+        {
+          "name": "Appa, Loyal Sky Bison",
+          "qty": 1
+        },
+        {
+          "name": "Invasion Reinforcements",
+          "qty": 1
+        },
+        {
+          "name": "Kindly Customer",
+          "qty": 1
+        },
+        {
+          "name": "Koala-Sheep",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Warriors",
+          "qty": 1
+        },
+        {
+          "name": "Momo, Rambunctious Rascal",
+          "qty": 1
+        },
+        {
+          "name": "Water Tribe Captain",
+          "qty": 1
+        },
+        {
+          "name": "Airbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Cloudshift",
+          "qty": 1
+        },
+        {
+          "name": "Enter the Avatar State",
+          "qty": 1
+        },
+        {
+          "name": "Path to Redemption",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-swordmaster",
+      "name": "Swordmaster",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Swordmaster“.",
+      "cards": [
+        {
+          "name": "Aardvark Sloth",
+          "qty": 1
+        },
+        {
+          "name": "Earth Kingdom Protectors",
+          "qty": 1
+        },
+        {
+          "name": "Glider Kids",
+          "qty": 1
+        },
+        {
+          "name": "Inspired Insurgent",
+          "qty": 1
+        },
+        {
+          "name": "Master Piandao",
+          "qty": 1
+        },
+        {
+          "name": "Sokka, Swordmaster",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Battle Fan",
+          "qty": 1
+        },
+        {
+          "name": "Meteor Sword",
+          "qty": 1
+        },
+        {
+          "name": "Trusty Boomerang",
+          "qty": 1
+        },
+        {
+          "name": "Razor Rings",
+          "qty": 1
+        },
+        {
+          "name": "Sokka's Sword Training",
+          "qty": 1
+        },
+        {
+          "name": "Duelist's Heritage",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-airbending",
+      "name": "Airbending",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Airbending“.",
+      "cards": [
+        {
+          "name": "Aang, the Last Airbender",
+          "qty": 1
+        },
+        {
+          "name": "Appa, Loyal Sky Bison",
+          "qty": 1
+        },
+        {
+          "name": "Glider Kids",
+          "qty": 1
+        },
+        {
+          "name": "Invasion Reinforcements",
+          "qty": 1
+        },
+        {
+          "name": "Jeong Jeong's Deserters",
+          "qty": 1
+        },
+        {
+          "name": "Koala-Sheep",
+          "qty": 1
+        },
+        {
+          "name": "Monk Gyatso",
+          "qty": 1
+        },
+        {
+          "name": "Rabaroo Troop",
+          "qty": 1
+        },
+        {
+          "name": "Airbender's Reversal",
+          "qty": 1
+        },
+        {
+          "name": "Airbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Airbender Ascension",
+          "qty": 1
+        },
+        {
+          "name": "Path to Redemption",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-freedom-fighters",
+      "name": "Freedom Fighters",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Freedom Fighters“.",
+      "cards": [
+        {
+          "name": "The Duke, Rebel Sentry",
+          "qty": 1
+        },
+        {
+          "name": "Inspired Insurgent",
+          "qty": 1
+        },
+        {
+          "name": "Jeong Jeong's Deserters",
+          "qty": 1
+        },
+        {
+          "name": "Jet, Rebel Leader",
+          "qty": 1
+        },
+        {
+          "name": "Pipsqueak, Rebel Strongarm",
+          "qty": 1
+        },
+        {
+          "name": "Rabaroo Troop",
+          "qty": 1
+        },
+        {
+          "name": "Toucan-Puffin",
+          "qty": 1
+        },
+        {
+          "name": "Wandering Musicians",
+          "qty": 1
+        },
+        {
+          "name": "Acrobatic Leap",
+          "qty": 1
+        },
+        {
+          "name": "Valorous Stance",
+          "qty": 1
+        },
+        {
+          "name": "Path to Redemption",
+          "qty": 1
+        },
+        {
+          "name": "Hook Swords",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-warriors",
+      "name": "Warriors",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Warriors“.",
+      "cards": [
+        {
+          "name": "Invasion Reinforcements",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Warrior Guard",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Warriors",
+          "qty": 1
+        },
+        {
+          "name": "Rabaroo Troop",
+          "qty": 1
+        },
+        {
+          "name": "Sokka, Lateral Strategist",
+          "qty": 1
+        },
+        {
+          "name": "Suki, Kyoshi Captain",
+          "qty": 1
+        },
+        {
+          "name": "Toucan-Puffin",
+          "qty": 1
+        },
+        {
+          "name": "Sokka's Sword Training",
+          "qty": 1
+        },
+        {
+          "name": "Valorous Stance",
+          "qty": 1
+        },
+        {
+          "name": "Path to Redemption",
+          "qty": 1
+        },
+        {
+          "name": "Team Avatar",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Battle Fan",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-alliance-1",
+      "name": "Alliance (1)",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Alliance (1)“.",
+      "cards": [
+        {
+          "name": "The Duke, Rebel Sentry",
+          "qty": 1
+        },
+        {
+          "name": "Glider Kids",
+          "qty": 1
+        },
+        {
+          "name": "Jet, Freedom Fighter",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Warrior Guard",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Warriors",
+          "qty": 1
+        },
+        {
+          "name": "Sokka, Lateral Strategist",
+          "qty": 1
+        },
+        {
+          "name": "South Pole Voyager",
+          "qty": 1
+        },
+        {
+          "name": "Suki, Kyoshi Warrior",
+          "qty": 1
+        },
+        {
+          "name": "Fancy Footwork",
+          "qty": 1
+        },
+        {
+          "name": "Sokka's Sword Training",
+          "qty": 1
+        },
+        {
+          "name": "Path to Redemption",
+          "qty": 1
+        },
+        {
+          "name": "Mechanical Glider",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-alliance-2",
+      "name": "Alliance (2)",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Alliance (2)“.",
+      "cards": [
+        {
+          "name": "The Duke, Rebel Sentry",
+          "qty": 1
+        },
+        {
+          "name": "Glider Kids",
+          "qty": 1
+        },
+        {
+          "name": "Inspired Insurgent",
+          "qty": 1
+        },
+        {
+          "name": "Jet, Rebel Leader",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Warriors",
+          "qty": 1
+        },
+        {
+          "name": "Sokka, Lateral Strategist",
+          "qty": 1
+        },
+        {
+          "name": "South Pole Voyager",
+          "qty": 1
+        },
+        {
+          "name": "Suki, Kyoshi Warrior",
+          "qty": 1
+        },
+        {
+          "name": "Acrobatic Leap",
+          "qty": 1
+        },
+        {
+          "name": "Fancy Footwork",
+          "qty": 1
+        },
+        {
+          "name": "Razor Rings",
+          "qty": 1
+        },
+        {
+          "name": "Mechanical Glider",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-gliding-1",
+      "name": "Gliding (1)",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Gliding (1)“.",
+      "cards": [
+        {
+          "name": "Aang, the Last Airbender",
+          "qty": 1
+        },
+        {
+          "name": "Air Nomad Student",
+          "qty": 1
+        },
+        {
+          "name": "Appa, Loyal Sky Bison",
+          "qty": 1
+        },
+        {
+          "name": "Kindly Customer",
+          "qty": 1
+        },
+        {
+          "name": "Koala-Sheep",
+          "qty": 1
+        },
+        {
+          "name": "Momo, Friendly Flier",
+          "qty": 1
+        },
+        {
+          "name": "Rabaroo Troop",
+          "qty": 1
+        },
+        {
+          "name": "Toucan-Puffin",
+          "qty": 1
+        },
+        {
+          "name": "Airbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Yip Yip!",
+          "qty": 1
+        },
+        {
+          "name": "Path to Redemption",
+          "qty": 1
+        },
+        {
+          "name": "Glider Staff",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-gliding-2",
+      "name": "Gliding (2)",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Gliding (2)“.",
+      "cards": [
+        {
+          "name": "Aang, the Last Airbender",
+          "qty": 1
+        },
+        {
+          "name": "Air Nomad Student",
+          "qty": 1
+        },
+        {
+          "name": "Appa, Loyal Sky Bison",
+          "qty": 1
+        },
+        {
+          "name": "Glider Kids",
+          "qty": 1
+        },
+        {
+          "name": "Inspired Insurgent",
+          "qty": 1
+        },
+        {
+          "name": "Jeong Jeong's Deserters",
+          "qty": 1
+        },
+        {
+          "name": "Momo, Friendly Flier",
+          "qty": 1
+        },
+        {
+          "name": "Water Tribe Captain",
+          "qty": 1
+        },
+        {
+          "name": "Yip Yip!",
+          "qty": 1
+        },
+        {
+          "name": "Tale of Momo",
+          "qty": 1
+        },
+        {
+          "name": "Path to Redemption",
+          "qty": 1
+        },
+        {
+          "name": "Glider Staff",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-hei-bai-1",
+      "name": "Hei Bai (1)",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Hei Bai (1)“.",
+      "cards": [
+        {
+          "name": "Aang, A Lot to Learn",
+          "qty": 1
+        },
+        {
+          "name": "Hei Bai, Spirit of Balance",
+          "qty": 1
+        },
+        {
+          "name": "Invasion Reinforcements",
+          "qty": 1
+        },
+        {
+          "name": "Koala-Sheep",
+          "qty": 1
+        },
+        {
+          "name": "Pretending Poxbearers",
+          "qty": 1
+        },
+        {
+          "name": "Rabaroo Troop",
+          "qty": 1
+        },
+        {
+          "name": "Suki, Courageous Rescuer",
+          "qty": 1
+        },
+        {
+          "name": "Vengeful Villagers",
+          "qty": 1
+        },
+        {
+          "name": "Acrobatic Leap",
+          "qty": 1
+        },
+        {
+          "name": "Sandbenders' Storm",
+          "qty": 1
+        },
+        {
+          "name": "That's Rough Buddy",
+          "qty": 1
+        },
+        {
+          "name": "Path to Redemption",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-hei-bai-2",
+      "name": "Hei Bai (2)",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Hei Bai (2)“.",
+      "cards": [
+        {
+          "name": "Aardvark Sloth",
+          "qty": 1
+        },
+        {
+          "name": "Aang, A Lot to Learn",
+          "qty": 1
+        },
+        {
+          "name": "Curious Farm Animals",
+          "qty": 1
+        },
+        {
+          "name": "Hei Bai, Spirit of Balance",
+          "qty": 1
+        },
+        {
+          "name": "Jeong Jeong's Deserters",
+          "qty": 1
+        },
+        {
+          "name": "Pretending Poxbearers",
+          "qty": 1
+        },
+        {
+          "name": "Rabaroo Troop",
+          "qty": 1
+        },
+        {
+          "name": "Suki, Courageous Rescuer",
+          "qty": 1
+        },
+        {
+          "name": "Sokka's Sword Training",
+          "qty": 1
+        },
+        {
+          "name": "That's Rough Buddy",
+          "qty": 1
+        },
+        {
+          "name": "Destined Confrontation",
+          "qty": 1
+        },
+        {
+          "name": "Path to Redemption",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-insurgent-1",
+      "name": "Insurgent (1)",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Insurgent (1)“.",
+      "cards": [
+        {
+          "name": "Aang, the Last Airbender",
+          "qty": 1
+        },
+        {
+          "name": "Appa, Loyal Sky Bison",
+          "qty": 1
+        },
+        {
+          "name": "Glider Kids",
+          "qty": 1
+        },
+        {
+          "name": "Inspired Insurgent",
+          "qty": 1
+        },
+        {
+          "name": "Invasion Reinforcements",
+          "qty": 1
+        },
+        {
+          "name": "Jeong Jeong's Deserters",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Warriors",
+          "qty": 1
+        },
+        {
+          "name": "Momo, Rambunctious Rascal",
+          "qty": 1
+        },
+        {
+          "name": "Airbender's Reversal",
+          "qty": 1
+        },
+        {
+          "name": "Razor Rings",
+          "qty": 1
+        },
+        {
+          "name": "Stand United",
+          "qty": 1
+        },
+        {
+          "name": "Tale of Momo",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-insurgent-2",
+      "name": "Insurgent (2)",
+      "group": "W",
+      "colors": [
+        "W"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Insurgent (2)“.",
+      "cards": [
+        {
+          "name": "Appa, Loyal Sky Bison",
+          "qty": 1
+        },
+        {
+          "name": "Hakoda, Selfless Commander",
+          "qty": 1
+        },
+        {
+          "name": "Glider Kids",
+          "qty": 1
+        },
+        {
+          "name": "Inspired Insurgent",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Warrior Guard",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Warriors",
+          "qty": 1
+        },
+        {
+          "name": "Momo, Rambunctious Rascal",
+          "qty": 1
+        },
+        {
+          "name": "Sokka, Lateral Strategist",
+          "qty": 1
+        },
+        {
+          "name": "Duelist's Heritage",
+          "qty": 1
+        },
+        {
+          "name": "Path to Redemption",
+          "qty": 1
+        },
+        {
+          "name": "Stand United",
+          "qty": 1
+        },
+        {
+          "name": "That's Rough Buddy",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Heath",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Plains",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    }
+  ]
+}
