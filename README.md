@@ -11,8 +11,8 @@ Mobile Sortierhilfe für einen **Magic: The Gathering Jumpstart Cube**: QR-Code 
 ## Enthalten
 
 - 51 **Magic: The Gathering | Marvel Super Heroes Jumpstart** Halfdecks
-- 66 **Magic: The Gathering | Avatar: The Last Airbender Jumpstart** Pakete aus 46 Themen
-- insgesamt **117** aufrufbare Jumpstart-Halfdecks/Paketvarianten
+- 66 offizielle **Magic: The Gathering | Avatar: The Last Airbender Jumpstart** Packlisten aus 46 Themen
+- **97 sichtbare Themen** in der Bibliothek (51 Marvel + 46 Avatar); Avatar-Themen mit zwei Inhalten werden unter derselben Themenkarte zusammengeführt
 - Gruppierung in **Rot → Blau → Weiß → Schwarz → Grün → Mehrfarbig**
 - echte Mana-Symbole aus dem lokalen Mana-Font
 - Suche auf der Übersichtsseite
@@ -22,7 +22,7 @@ Mobile Sortierhilfe für einen **Magic: The Gathering Jumpstart Cube**: QR-Code 
 - druckbare QR-Proxy-Karte unter `proxy.html`
 - JSON-basierte Datenhaltung für spätere eigene Decks
 
-Die Marvel- und Avatar-Halfdecks haben jeweils 20 Karten. Bei Avatar werden Themen mit mehreren möglichen Paketlisten als getrennte Varianten wie `Gliding (1)` und `Gliding (2)` geführt. Basic-Land-Artworks bzw. Collector-Number-Varianten werden in der Bibliothek nach Kartenname zusammengefasst, weil das beim Zurücksortieren übersichtlicher ist.
+Die Marvel- und Avatar-Halfdecks haben jeweils 20 Karten. Bei Avatar werden Themen mit zwei offiziellen Packlisten nur einmal angezeigt, weil beide dieselbe Themen-/Artkarte verwenden. Statt `Gliding (1)` und `Gliding (2)` zeigt die Bibliothek z. B. `Gliding` mit `Erkennung*: Koala-Sheep oder Glider Kids`; nach Auswahl der vorhandenen Erkennungskarte erscheint die passende vollständige 20-Karten-Liste. Basic-Land-Artworks bzw. Collector-Number-Varianten werden in der Bibliothek nach Kartenname zusammengefasst, weil das beim Zurücksortieren übersichtlicher ist.
 
 ## Eigenes Jumpstart-Halfdeck hinzufügen
 
