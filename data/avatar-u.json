@@ -1,0 +1,918 @@
+{
+  "collection": "Magic: The Gathering | Avatar: The Last Airbender Jumpstart",
+  "setCode": "TLE",
+  "group": "U",
+  "source": "https://magic.wizards.com/en/news/announcements/avatar-the-last-airbender-jumpstart-booster-themes",
+  "decks": [
+    {
+      "id": "avatar-katara",
+      "name": "Katara",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Katara“.",
+      "cards": [
+        {
+          "name": "Geyser Leaper",
+          "qty": 1
+        },
+        {
+          "name": "Gran-Gran",
+          "qty": 1
+        },
+        {
+          "name": "Katara, Waterbending Master",
+          "qty": 1
+        },
+        {
+          "name": "Master Pakku",
+          "qty": 1
+        },
+        {
+          "name": "Rowdy Snowballers",
+          "qty": 1
+        },
+        {
+          "name": "Sokka, Lateral Strategist",
+          "qty": 1
+        },
+        {
+          "name": "Turtle-Seals",
+          "qty": 1
+        },
+        {
+          "name": "Consider",
+          "qty": 1
+        },
+        {
+          "name": "It'll Quench Ya!",
+          "qty": 1
+        },
+        {
+          "name": "Octopus Form",
+          "qty": 1
+        },
+        {
+          "name": "Sokka's Haiku",
+          "qty": 1
+        },
+        {
+          "name": "Watery Grasp",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-librarian",
+      "name": "Librarian",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Librarian“.",
+      "cards": [
+        {
+          "name": "Dutiful Knowledge Seeker",
+          "qty": 1
+        },
+        {
+          "name": "Giant Koi",
+          "qty": 1
+        },
+        {
+          "name": "Knowledge Seeker",
+          "qty": 1
+        },
+        {
+          "name": "Professor Zei, Anthropologist",
+          "qty": 1
+        },
+        {
+          "name": "Suspicious Bookcase",
+          "qty": 1
+        },
+        {
+          "name": "Wan Shi Tong, All-Knowing",
+          "qty": 1
+        },
+        {
+          "name": "Accumulate Wisdom",
+          "qty": 1
+        },
+        {
+          "name": "Brainstorm",
+          "qty": 1
+        },
+        {
+          "name": "Octopus Form",
+          "qty": 1
+        },
+        {
+          "name": "Zuko's Exile",
+          "qty": 1
+        },
+        {
+          "name": "Lost in the Spirit World",
+          "qty": 1
+        },
+        {
+          "name": "Waterbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-adaptive",
+      "name": "Adaptive",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Adaptive“.",
+      "cards": [
+        {
+          "name": "The Blue Spirit",
+          "qty": 1
+        },
+        {
+          "name": "Giant Koi",
+          "qty": 1
+        },
+        {
+          "name": "Glider Kids",
+          "qty": 1
+        },
+        {
+          "name": "Katara, Bending Prodigy",
+          "qty": 1
+        },
+        {
+          "name": "Princess Yue",
+          "qty": 1
+        },
+        {
+          "name": "Rowdy Snowballers",
+          "qty": 1
+        },
+        {
+          "name": "Teo, Spirited Glider",
+          "qty": 1
+        },
+        {
+          "name": "Frantic Search",
+          "qty": 1
+        },
+        {
+          "name": "Boomerang Basics",
+          "qty": 1
+        },
+        {
+          "name": "Lost in the Spirit World",
+          "qty": 1
+        },
+        {
+          "name": "Waterbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Battle Fan",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-spirit",
+      "name": "Spirit",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Spirit“.",
+      "cards": [
+        {
+          "name": "Baboon Spirit",
+          "qty": 1
+        },
+        {
+          "name": "Benevolent River Spirit",
+          "qty": 1
+        },
+        {
+          "name": "Dutiful Knowledge Seeker",
+          "qty": 1
+        },
+        {
+          "name": "Flexible Waterbender",
+          "qty": 1
+        },
+        {
+          "name": "Flying Dolphin-Fish",
+          "qty": 1
+        },
+        {
+          "name": "Giant Koi",
+          "qty": 1
+        },
+        {
+          "name": "Knowledge Seeker",
+          "qty": 1
+        },
+        {
+          "name": "Dramatic Reversal",
+          "qty": 1
+        },
+        {
+          "name": "It'll Quench Ya!",
+          "qty": 1
+        },
+        {
+          "name": "Octopus Form",
+          "qty": 1
+        },
+        {
+          "name": "Lost in the Spirit World",
+          "qty": 1
+        },
+        {
+          "name": "The Spirit Oasis",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-underwater",
+      "name": "Underwater",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Underwater“.",
+      "cards": [
+        {
+          "name": "Flying Dolphin-Fish",
+          "qty": 1
+        },
+        {
+          "name": "Giant Koi",
+          "qty": 1
+        },
+        {
+          "name": "Rowdy Snowballers",
+          "qty": 1
+        },
+        {
+          "name": "Serpent of the Pass",
+          "qty": 1
+        },
+        {
+          "name": "Tui and La, Moon and Ocean",
+          "qty": 1
+        },
+        {
+          "name": "Turtle-Seals",
+          "qty": 1
+        },
+        {
+          "name": "Octopus Form",
+          "qty": 1
+        },
+        {
+          "name": "Unagi's Spray",
+          "qty": 1
+        },
+        {
+          "name": "Honest Work",
+          "qty": 1
+        },
+        {
+          "name": "Coastal Piracy",
+          "qty": 1
+        },
+        {
+          "name": "Invasion Submersible",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        },
+        {
+          "name": "White Lotus Hideout",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-adept-1",
+      "name": "Adept (1)",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Adept (1)“.",
+      "cards": [
+        {
+          "name": "Forecasting Fortune Teller",
+          "qty": 1
+        },
+        {
+          "name": "Giant Koi",
+          "qty": 1
+        },
+        {
+          "name": "Iguana Parrot",
+          "qty": 1
+        },
+        {
+          "name": "Katara, Bending Prodigy",
+          "qty": 1
+        },
+        {
+          "name": "Professor Zei, Anthropologist",
+          "qty": 1
+        },
+        {
+          "name": "Serpent of the Pass",
+          "qty": 1
+        },
+        {
+          "name": "Turtle-Seals",
+          "qty": 1
+        },
+        {
+          "name": "Dramatic Reversal",
+          "qty": 1
+        },
+        {
+          "name": "Unagi's Spray",
+          "qty": 1
+        },
+        {
+          "name": "Crashing Wave",
+          "qty": 1
+        },
+        {
+          "name": "Waterbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Nightmares and Daydreams",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-adept-2",
+      "name": "Adept (2)",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Adept (2)“.",
+      "cards": [
+        {
+          "name": "Geyser Leaper",
+          "qty": 1
+        },
+        {
+          "name": "Iguana Parrot",
+          "qty": 1
+        },
+        {
+          "name": "Master Pakku",
+          "qty": 1
+        },
+        {
+          "name": "Katara, Bending Prodigy",
+          "qty": 1
+        },
+        {
+          "name": "Professor Zei, Anthropologist",
+          "qty": 1
+        },
+        {
+          "name": "Serpent of the Pass",
+          "qty": 1
+        },
+        {
+          "name": "Teo, Spirited Glider",
+          "qty": 1
+        },
+        {
+          "name": "Consider",
+          "qty": 1
+        },
+        {
+          "name": "Lost Days",
+          "qty": 1
+        },
+        {
+          "name": "Octopus Form",
+          "qty": 1
+        },
+        {
+          "name": "Waterbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Nightmares and Daydreams",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-lessons-1",
+      "name": "Lessons (1)",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Lessons (1)“.",
+      "cards": [
+        {
+          "name": "Giant Koi",
+          "qty": 1
+        },
+        {
+          "name": "Glider Kids",
+          "qty": 1
+        },
+        {
+          "name": "Gran-Gran",
+          "qty": 1
+        },
+        {
+          "name": "Iguana Parrot",
+          "qty": 1
+        },
+        {
+          "name": "Katara, Seeking Revenge",
+          "qty": 1
+        },
+        {
+          "name": "Platypus-Bear",
+          "qty": 1
+        },
+        {
+          "name": "Accumulate Wisdom",
+          "qty": 1
+        },
+        {
+          "name": "It'll Quench Ya!",
+          "qty": 1
+        },
+        {
+          "name": "Octopus Form",
+          "qty": 1
+        },
+        {
+          "name": "Whirlwind Technique",
+          "qty": 1
+        },
+        {
+          "name": "Boomerang Basics",
+          "qty": 1
+        },
+        {
+          "name": "Chakra Meditation",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-lessons-2",
+      "name": "Lessons (2)",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Lessons (2)“.",
+      "cards": [
+        {
+          "name": "Geyser Leaper",
+          "qty": 1
+        },
+        {
+          "name": "Gran-Gran",
+          "qty": 1
+        },
+        {
+          "name": "Iguana Parrot",
+          "qty": 1
+        },
+        {
+          "name": "Katara, Seeking Revenge",
+          "qty": 1
+        },
+        {
+          "name": "Master Pakku",
+          "qty": 1
+        },
+        {
+          "name": "Platypus-Bear",
+          "qty": 1
+        },
+        {
+          "name": "Accumulate Wisdom",
+          "qty": 1
+        },
+        {
+          "name": "Octopus Form",
+          "qty": 1
+        },
+        {
+          "name": "Lost Days",
+          "qty": 1
+        },
+        {
+          "name": "Whirlwind Technique",
+          "qty": 1
+        },
+        {
+          "name": "Waterbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Chakra Meditation",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-soaring-1",
+      "name": "Soaring (1)",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Soaring (1)“.",
+      "cards": [
+        {
+          "name": "Cat-Owl",
+          "qty": 1
+        },
+        {
+          "name": "Flying Dolphin-Fish",
+          "qty": 1
+        },
+        {
+          "name": "Forecasting Fortune Teller",
+          "qty": 1
+        },
+        {
+          "name": "Giant Koi",
+          "qty": 1
+        },
+        {
+          "name": "Messenger Hawk",
+          "qty": 1
+        },
+        {
+          "name": "The Mechanist, Aerial Artisan",
+          "qty": 1
+        },
+        {
+          "name": "Sokka, Lateral Strategist",
+          "qty": 1
+        },
+        {
+          "name": "Teo, Spirited Glider",
+          "qty": 1
+        },
+        {
+          "name": "Sokka's Haiku",
+          "qty": 1
+        },
+        {
+          "name": "Boomerang Basics",
+          "qty": 1
+        },
+        {
+          "name": "Watery Grasp",
+          "qty": 1
+        },
+        {
+          "name": "Mechanical Glider",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-soaring-2",
+      "name": "Soaring (2)",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Soaring (2)“.",
+      "cards": [
+        {
+          "name": "Benevolent River Spirit",
+          "qty": 1
+        },
+        {
+          "name": "Cat-Owl",
+          "qty": 1
+        },
+        {
+          "name": "Flying Dolphin-Fish",
+          "qty": 1
+        },
+        {
+          "name": "Giant Koi",
+          "qty": 1
+        },
+        {
+          "name": "Messenger Hawk",
+          "qty": 1
+        },
+        {
+          "name": "Sokka, Lateral Strategist",
+          "qty": 1
+        },
+        {
+          "name": "Teo, Spirited Glider",
+          "qty": 1
+        },
+        {
+          "name": "Yue, the Moon Spirit",
+          "qty": 1
+        },
+        {
+          "name": "Frantic Search",
+          "qty": 1
+        },
+        {
+          "name": "Octopus Form",
+          "qty": 1
+        },
+        {
+          "name": "Boomerang Basics",
+          "qty": 1
+        },
+        {
+          "name": "Watery Grasp",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-wise-1",
+      "name": "Wise (1)",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Wise (1)“.",
+      "cards": [
+        {
+          "name": "Forecasting Fortune Teller",
+          "qty": 1
+        },
+        {
+          "name": "Gran-Gran",
+          "qty": 1
+        },
+        {
+          "name": "Katara, Bending Prodigy",
+          "qty": 1
+        },
+        {
+          "name": "Messenger Hawk",
+          "qty": 1
+        },
+        {
+          "name": "Otter-Penguin",
+          "qty": 1
+        },
+        {
+          "name": "Rowdy Snowballers",
+          "qty": 1
+        },
+        {
+          "name": "Turtle-Seals",
+          "qty": 1
+        },
+        {
+          "name": "Consider",
+          "qty": 1
+        },
+        {
+          "name": "Waterbender's Restoration",
+          "qty": 1
+        },
+        {
+          "name": "Whirlwind Technique",
+          "qty": 1
+        },
+        {
+          "name": "Waterbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Coastal Piracy",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-wise-2",
+      "name": "Wise (2)",
+      "group": "U",
+      "colors": [
+        "U"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Wise (2)“.",
+      "cards": [
+        {
+          "name": "The Blue Spirit",
+          "qty": 1
+        },
+        {
+          "name": "Knowledge Seeker",
+          "qty": 1
+        },
+        {
+          "name": "Messenger Hawk",
+          "qty": 1
+        },
+        {
+          "name": "Otter-Penguin",
+          "qty": 1
+        },
+        {
+          "name": "Rowdy Snowballers",
+          "qty": 1
+        },
+        {
+          "name": "Sokka, Lateral Strategist",
+          "qty": 1
+        },
+        {
+          "name": "Tiger-Seal",
+          "qty": 1
+        },
+        {
+          "name": "Turtle-Seals",
+          "qty": 1
+        },
+        {
+          "name": "Consider",
+          "qty": 1
+        },
+        {
+          "name": "It'll Quench Ya!",
+          "qty": 1
+        },
+        {
+          "name": "Sokka's Haiku",
+          "qty": 1
+        },
+        {
+          "name": "Whirlwind Technique",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Isle",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Island",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    }
+  ]
+}
