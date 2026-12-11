@@ -61,6 +61,85 @@ function cardTotal(deck) {
     .reduce((sum, item) => sum + Number(item.qty || 0), 0);
 }
 
+function allDeckEntries(deck) {
+  return [...(deck.cards || []), ...(deck.lands || [])];
+}
+
+function variantBaseName(name = "") {
+  const match = name.match(/^(.*) \(([12])\)$/);
+  return match ? { base: match[1], number: Number(match[2]) } : null;
+}
+
+function uniqueVariantEntries(deck, otherDeck) {
+  const otherCounts = new Map();
+  allDeckEntries(otherDeck).forEach(item => {
+    otherCounts.set(item.name, (otherCounts.get(item.name) || 0) + Number(item.qty || 0));
+  });
+
+  return allDeckEntries(deck).filter(item => {
+    const ownQty = Number(item.qty || 0);
+    return ownQty > (otherCounts.get(item.name) || 0);
+  });
+}
+
+function recognitionCard(deck, otherDeck, preferredName) {
+  const unique = uniqueVariantEntries(deck, otherDeck);
+  if (preferredName) {
+    const preferred = unique.find(item => item.name === preferredName);
+    if (preferred) return preferred.name;
+  }
+  return (unique.find(item => item.type === "Creature") || unique[0])?.name || "abweichende Karte";
+}
+
+function collapseAvatarVariants(decks) {
+  const regular = [];
+  const variantGroups = new Map();
+
+  decks.forEach(deck => {
+    const variant = deck.collection?.includes("Avatar: The Last Airbender")
+      ? variantBaseName(deck.name)
+      : null;
+
+    if (!variant) {
+      regular.push(deck);
+      return;
+    }
+
+    const key = `${deck.sourceFile}::${variant.base}`;
+    if (!variantGroups.has(key)) variantGroups.set(key, []);
+    variantGroups.get(key).push({ ...deck, variantNumber: variant.number });
+  });
+
+  const preferredRecognition = {
+    Gliding: ["Koala-Sheep", "Glider Kids"]
+  };
+
+  variantGroups.forEach(variants => {
+    variants.sort((a, b) => a.variantNumber - b.variantNumber);
+    if (variants.length !== 2) {
+      regular.push(...variants);
+      return;
+    }
+
+    const [first, second] = variants;
+    const base = variantBaseName(first.name).base;
+    const preferred = preferredRecognition[base] || [];
+    const firstCue = recognitionCard(first, second, preferred[0]);
+    const secondCue = recognitionCard(second, first, preferred[1]);
+
+    regular.push({
+      ...first,
+      id: first.id.replace(/-[12]$/, ""),
+      name: base,
+      description: `Offizielles Avatar: The Last Airbender Jumpstart-Thema „${base}“.`,
+      variants: [first, second],
+      variantRecognition: [firstCue, secondCue]
+    });
+  });
+
+  return regular;
+}
+
 async function loadLibrary() {
   const configResponse = await fetch("data/library.json", { cache: "no-cache" });
   if (!configResponse.ok) throw new Error("library.json konnte nicht geladen werden.");
@@ -83,7 +162,7 @@ async function loadLibrary() {
     }))
   );
 
-  return { config, decks };
+  return { config, decks: collapseAvatarVariants(decks) };
 }
 
 function createDeckCard(deck) {
@@ -93,6 +172,15 @@ function createDeckCard(deck) {
   link.append(el("h3", "deck-name", deck.name));
   link.append(manaRow(deck.colors || [deck.group]));
   link.append(el("p", "deck-desc", deck.description || "Keine Beschreibung hinterlegt."));
+
+  if (deck.variants?.length === 2) {
+    link.append(el(
+      "p",
+      "variant-hint",
+      `Erkennung*: ${deck.variantRecognition[0]} oder ${deck.variantRecognition[1]}`
+    ));
+  }
+
   return link;
 }
 
@@ -113,7 +201,7 @@ function renderOverview(config, decks) {
   search.placeholder = "Deck suchen…";
   search.autocomplete = "off";
   search.setAttribute("aria-label", "Deck suchen");
-  const count = el("div", "library-count", `${decks.length} Halfdecks`);
+  const count = el("div", "library-count", `${decks.length} Themen`);
   toolbar.append(search, count);
   hero.append(toolbar);
   app.append(hero);
@@ -135,13 +223,13 @@ function renderOverview(config, decks) {
     if (group === "M") title.append(manaRow(["W", "U", "B", "R", "G"]));
     else title.append(manaBadge(group));
     title.append(document.createTextNode(COLOR_INFO[group]?.name || group));
-    title.append(el("span", "count", `${groupDecks.length} Decks`));
+    title.append(el("span", "count", `${groupDecks.length} Themen`));
     section.append(title);
 
     const grid = el("div", "deck-grid");
     groupDecks.forEach(deck => {
       const card = createDeckCard(deck);
-      card.dataset.search = `${deck.name} ${deck.description || ""}`.toLocaleLowerCase("de");
+      card.dataset.search = `${deck.name} ${deck.description || ""} ${(deck.variantRecognition || []).join(" ")}`.toLocaleLowerCase("de");
       grid.append(card);
     });
     section.append(grid);
@@ -151,6 +239,14 @@ function renderOverview(config, decks) {
 
   const noResults = el("div", "empty-state hidden", "Kein passendes Deck gefunden.");
   app.append(noResults);
+
+  if (decks.some(deck => deck.variants?.length === 2)) {
+    app.append(el(
+      "p",
+      "variant-overview-note",
+      "* Einige Avatar-Themen werden von Wizards mit derselben Themenkarte, aber zwei unterschiedlichen offiziellen 20-Karten-Inhalten verkauft. Die genannten Erkennungskarten helfen dir, deinen Inhalt zuzuordnen."
+    ));
+  }
 
   search.addEventListener("input", () => {
     const query = search.value.trim().toLocaleLowerCase("de");
@@ -169,7 +265,7 @@ function renderOverview(config, decks) {
       section.classList.toggle("hidden", sectionVisible === 0);
     });
 
-    count.textContent = query ? `${visible} Treffer` : `${decks.length} Halfdecks`;
+    count.textContent = query ? `${visible} Treffer` : `${decks.length} Themen`;
     noResults.classList.toggle("hidden", visible !== 0);
   });
 }
@@ -274,8 +370,71 @@ function groupedDeckEntries(deck) {
     .filter(group => group.entries.length > 0);
 }
 
+async function renderDeckLists(deck, target) {
+  target.replaceChildren();
+
+  const loadingTypes = el("div", "type-loading", "Kartentypen werden zugeordnet …");
+  target.append(loadingTypes);
+  await resolveMissingCardTypes(deck);
+  loadingTypes.remove();
+
+  const lists = el("div", "card-lists card-lists-types");
+  groupedDeckEntries(deck).forEach(group => {
+    lists.append(renderList(TYPE_LABELS[group.type] || group.type, group.entries));
+  });
+  target.append(lists);
+}
+
+function variantSelector(deck, listTarget, initiallySelected = -1) {
+  const panel = el("section", "variant-panel");
+  panel.append(el("h2", "", "Welche Packliste hast du?"));
+  panel.append(el(
+    "p",
+    "variant-recognition",
+    `Erkennung*: ${deck.variantRecognition[0]} oder ${deck.variantRecognition[1]}`
+  ));
+  panel.append(el(
+    "p",
+    "variant-explanation",
+    "* Wizards verkauft bei einigen Avatar-Themen zwei verschiedene offizielle 20-Karten-Inhalte unter derselben Themen-/Artkarte. Deshalb verwenden wir hier keine Bezeichnungen wie „1“ oder „2“."
+  ));
+
+  const buttons = el("div", "variant-buttons");
+
+  deck.variants.forEach((variant, index) => {
+    const cue = deck.variantRecognition[index];
+    const button = el("button", "variant-button", `Enthält ${cue}`);
+    button.type = "button";
+
+    button.addEventListener("click", async () => {
+      buttons.querySelectorAll(".variant-button").forEach(item => {
+        item.classList.toggle("active", item === button);
+      });
+      await renderDeckLists(variant, listTarget);
+    });
+
+    buttons.append(button);
+  });
+
+  panel.append(buttons);
+
+  if (initiallySelected >= 0 && buttons.children[initiallySelected]) {
+    queueMicrotask(() => buttons.children[initiallySelected].click());
+  } else {
+    listTarget.replaceChildren(el(
+      "div",
+      "variant-prompt",
+      "Nimm eine der beiden Erkennungskarten aus deinem Halfdeck und tippe oben auf die passende Auswahl."
+    ));
+  }
+
+  return panel;
+}
+
 async function renderDetail(config, decks, deckId) {
-  const deck = decks.find(item => item.id === deckId);
+  const deck = decks.find(item =>
+    item.id === deckId || item.variants?.some(variant => variant.id === deckId)
+  );
   app.replaceChildren();
 
   const detail = el("article", `detail group-${deck?.group || "M"}`);
@@ -299,22 +458,27 @@ async function renderDetail(config, decks, deckId) {
 
   const meta = el("div", "detail-meta");
   meta.append(manaRow(deck.colors || [deck.group]));
-  meta.append(el("span", "", `${cardTotal(deck)} Karten gesamt`));
+  meta.append(el(
+    "span",
+    "",
+    deck.variants?.length === 2 ? "20 Karten pro Pack · 2 mögliche offizielle Inhalte*" : `${cardTotal(deck)} Karten gesamt`
+  ));
   head.append(meta);
   detail.append(head);
 
-  const loadingTypes = el("div", "type-loading", "Kartentypen werden zugeordnet …");
-  detail.append(loadingTypes);
+  const listTarget = el("div", "deck-list-target");
+
+  if (deck.variants?.length === 2) {
+    const selectedIndex = deck.variants.findIndex(variant => variant.id === deckId);
+    detail.append(variantSelector(deck, listTarget, selectedIndex));
+    detail.append(listTarget);
+    app.append(detail);
+    return;
+  }
+
+  detail.append(listTarget);
   app.append(detail);
-
-  await resolveMissingCardTypes(deck);
-  loadingTypes.remove();
-
-  const lists = el("div", "card-lists card-lists-types");
-  groupedDeckEntries(deck).forEach(group => {
-    lists.append(renderList(TYPE_LABELS[group.type] || group.type, group.entries));
-  });
-  detail.append(lists);
+  await renderDeckLists(deck, listTarget);
 }
 
 async function init() {
