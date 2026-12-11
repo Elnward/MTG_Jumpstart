@@ -1,0 +1,922 @@
+{
+  "collection": "Magic: The Gathering | Avatar: The Last Airbender Jumpstart",
+  "setCode": "TLE",
+  "group": "R",
+  "source": "https://magic.wizards.com/en/news/announcements/avatar-the-last-airbender-jumpstart-booster-themes",
+  "decks": [
+    {
+      "id": "avatar-roku",
+      "name": "Roku",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Roku“.",
+      "cards": [
+        {
+          "name": "Avatar Roku, Firebender",
+          "qty": 1
+        },
+        {
+          "name": "Boar-q-pine",
+          "qty": 1
+        },
+        {
+          "name": "Fang, Roku's Companion",
+          "qty": 1
+        },
+        {
+          "name": "Fire Sages",
+          "qty": 1
+        },
+        {
+          "name": "Jeong Jeong, the Deserter",
+          "qty": 1
+        },
+        {
+          "name": "Loyal Fire Sage",
+          "qty": 1
+        },
+        {
+          "name": "Yuyan Archers",
+          "qty": 1
+        },
+        {
+          "name": "Firebending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Frantic Confrontation",
+          "qty": 1
+        },
+        {
+          "name": "Roku's Mastery",
+          "qty": 1
+        },
+        {
+          "name": "Crescent Island Temple",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        },
+        {
+          "name": "White Lotus Hideout",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-zuko",
+      "name": "Zuko",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Zuko“.",
+      "cards": [
+        {
+          "name": "Dragon Moose",
+          "qty": 1
+        },
+        {
+          "name": "Mai, Jaded Edge",
+          "qty": 1
+        },
+        {
+          "name": "Mongoose Lizard",
+          "qty": 1
+        },
+        {
+          "name": "Yuyan Archers",
+          "qty": 1
+        },
+        {
+          "name": "Zuko, Firebending Master",
+          "qty": 1
+        },
+        {
+          "name": "Firebending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Attacks",
+          "qty": 1
+        },
+        {
+          "name": "Fists of Flame",
+          "qty": 1
+        },
+        {
+          "name": "Frantic Confrontation",
+          "qty": 1
+        },
+        {
+          "name": "Lightning Strike",
+          "qty": 1
+        },
+        {
+          "name": "Lost in Memories",
+          "qty": 1
+        },
+        {
+          "name": "War Balloon",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-fire-nation",
+      "name": "Fire Nation",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Fire Nation“.",
+      "cards": [
+        {
+          "name": "Firebending Student",
+          "qty": 1
+        },
+        {
+          "name": "Longshot, Rebel Bowman",
+          "qty": 1
+        },
+        {
+          "name": "Mai, Jaded Edge",
+          "qty": 1
+        },
+        {
+          "name": "Ty Lee, Artful Acrobat",
+          "qty": 1
+        },
+        {
+          "name": "Zuko, Seeking Honor",
+          "qty": 1
+        },
+        {
+          "name": "Cunning Maneuver",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Attacks",
+          "qty": 1
+        },
+        {
+          "name": "Firebending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Fists of Flame",
+          "qty": 1
+        },
+        {
+          "name": "How to Start a Riot",
+          "qty": 1
+        },
+        {
+          "name": "Lightning Strike",
+          "qty": 1
+        },
+        {
+          "name": "Storm of Memories",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-iroh",
+      "name": "Iroh",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Iroh“.",
+      "cards": [
+        {
+          "name": "Boar-q-pine",
+          "qty": 1
+        },
+        {
+          "name": "Deserter's Disciple",
+          "qty": 1
+        },
+        {
+          "name": "Jeong Jeong, the Deserter",
+          "qty": 1
+        },
+        {
+          "name": "Iroh, Dragon of the West",
+          "qty": 1
+        },
+        {
+          "name": "Mongoose Lizard",
+          "qty": 1
+        },
+        {
+          "name": "Tiger-Dillo",
+          "qty": 1
+        },
+        {
+          "name": "Zuko, Seeking Honor",
+          "qty": 1
+        },
+        {
+          "name": "Bolt Bend",
+          "qty": 1
+        },
+        {
+          "name": "Firebending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Cathartic Reunion",
+          "qty": 1
+        },
+        {
+          "name": "Fiery Confluence",
+          "qty": 1
+        },
+        {
+          "name": "Iroh's Demonstration",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-musicians",
+      "name": "Musicians",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Musicians“.",
+      "cards": [
+        {
+          "name": "Chong and Lily, Nomads",
+          "qty": 1
+        },
+        {
+          "name": "Freedom Fighter Recruit",
+          "qty": 1
+        },
+        {
+          "name": "Moku, Meandering Drummer",
+          "qty": 1
+        },
+        {
+          "name": "Mongoose Lizard",
+          "qty": 1
+        },
+        {
+          "name": "Rough Rhino Cavalry",
+          "qty": 1
+        },
+        {
+          "name": "Ty Lee, Artful Acrobat",
+          "qty": 1
+        },
+        {
+          "name": "Wandering Musicians",
+          "qty": 1
+        },
+        {
+          "name": "Cunning Maneuver",
+          "qty": 1
+        },
+        {
+          "name": "Bumi Bash",
+          "qty": 1
+        },
+        {
+          "name": "Explosive Shot",
+          "qty": 1
+        },
+        {
+          "name": "The Cave of Two Lovers",
+          "qty": 1
+        },
+        {
+          "name": "Founding of Omashu",
+          "qty": 1
+        },
+        {
+          "name": "Secret Tunnel",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 6,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-firebending-1",
+      "name": "Firebending (1)",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Firebending (1)“.",
+      "cards": [
+        {
+          "name": "Dragon Moose",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Cadets",
+          "qty": 1
+        },
+        {
+          "name": "Fire Sages",
+          "qty": 1
+        },
+        {
+          "name": "Jeong Jeong, the Deserter",
+          "qty": 1
+        },
+        {
+          "name": "Loyal Fire Sage",
+          "qty": 1
+        },
+        {
+          "name": "Zuko, Exiled Prince",
+          "qty": 1
+        },
+        {
+          "name": "Cunning Maneuver",
+          "qty": 1
+        },
+        {
+          "name": "Firebending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Lightning Strike",
+          "qty": 1
+        },
+        {
+          "name": "Roku's Mastery",
+          "qty": 1
+        },
+        {
+          "name": "Reckless Blaze",
+          "qty": 1
+        },
+        {
+          "name": "Firebender Ascension",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-firebending-2",
+      "name": "Firebending (2)",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Firebending (2)“.",
+      "cards": [
+        {
+          "name": "Fire Nation Cadets",
+          "qty": 1
+        },
+        {
+          "name": "Jeong Jeong, the Deserter",
+          "qty": 1
+        },
+        {
+          "name": "Loyal Fire Sage",
+          "qty": 1
+        },
+        {
+          "name": "Moku, Meandering Drummer",
+          "qty": 1
+        },
+        {
+          "name": "Rough Rhino Cavalry",
+          "qty": 1
+        },
+        {
+          "name": "Yuyan Archers",
+          "qty": 1
+        },
+        {
+          "name": "Zuko, Exiled Prince",
+          "qty": 1
+        },
+        {
+          "name": "Combustion Technique",
+          "qty": 1
+        },
+        {
+          "name": "Cunning Maneuver",
+          "qty": 1
+        },
+        {
+          "name": "Firebending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Attacks",
+          "qty": 1
+        },
+        {
+          "name": "Reckless Blaze",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-powerful-1",
+      "name": "Powerful (1)",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Powerful (1)“.",
+      "cards": [
+        {
+          "name": "Deserter's Disciple",
+          "qty": 1
+        },
+        {
+          "name": "Earth Rumble Wrestlers",
+          "qty": 1
+        },
+        {
+          "name": "Fang, Roku's Companion",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Raider",
+          "qty": 1
+        },
+        {
+          "name": "Mongoose Lizard",
+          "qty": 1
+        },
+        {
+          "name": "Rough Rhino Cavalry",
+          "qty": 1
+        },
+        {
+          "name": "Tiger-Dillo",
+          "qty": 1
+        },
+        {
+          "name": "Uncle Iroh",
+          "qty": 1
+        },
+        {
+          "name": "Firebending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Cathartic Reunion",
+          "qty": 1
+        },
+        {
+          "name": "Iroh's Demonstration",
+          "qty": 1
+        },
+        {
+          "name": "Twin Blades",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-powerful-2",
+      "name": "Powerful (2)",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Powerful (2)“.",
+      "cards": [
+        {
+          "name": "Combustion Man",
+          "qty": 1
+        },
+        {
+          "name": "Fang, Roku's Companion",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Raider",
+          "qty": 1
+        },
+        {
+          "name": "Freedom Fighter Recruit",
+          "qty": 1
+        },
+        {
+          "name": "Komodo Rhino",
+          "qty": 1
+        },
+        {
+          "name": "Mongoose Lizard",
+          "qty": 1
+        },
+        {
+          "name": "Tiger-Dillo",
+          "qty": 1
+        },
+        {
+          "name": "Uncle Iroh",
+          "qty": 1
+        },
+        {
+          "name": "Firebending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Hog-Monkey Rampage",
+          "qty": 1
+        },
+        {
+          "name": "How to Start a Riot",
+          "qty": 1
+        },
+        {
+          "name": "Cathartic Reunion",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-rebelling-1",
+      "name": "Rebelling (1)",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Rebelling (1)“.",
+      "cards": [
+        {
+          "name": "Freedom Fighter Recruit",
+          "qty": 1
+        },
+        {
+          "name": "Jet, Freedom Fighter",
+          "qty": 1
+        },
+        {
+          "name": "Longshot, Rebel Bowman",
+          "qty": 1
+        },
+        {
+          "name": "Smellerbee, Rebel Fighter",
+          "qty": 1
+        },
+        {
+          "name": "Treetop Freedom Fighters",
+          "qty": 1
+        },
+        {
+          "name": "Yuyan Archers",
+          "qty": 1
+        },
+        {
+          "name": "Zuko, Seeking Honor",
+          "qty": 1
+        },
+        {
+          "name": "Cunning Maneuver",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Attacks",
+          "qty": 1
+        },
+        {
+          "name": "How to Start a Riot",
+          "qty": 1
+        },
+        {
+          "name": "Bumi Bash",
+          "qty": 1
+        },
+        {
+          "name": "Explosive Shot",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-rebelling-2",
+      "name": "Rebelling (2)",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Rebelling (2)“.",
+      "cards": [
+        {
+          "name": "Deserter's Disciple",
+          "qty": 1
+        },
+        {
+          "name": "Freedom Fighter Recruit",
+          "qty": 1
+        },
+        {
+          "name": "Jet, Freedom Fighter",
+          "qty": 1
+        },
+        {
+          "name": "Longshot, Rebel Bowman",
+          "qty": 1
+        },
+        {
+          "name": "Smellerbee, Rebel Fighter",
+          "qty": 1
+        },
+        {
+          "name": "Treetop Freedom Fighters",
+          "qty": 1
+        },
+        {
+          "name": "Zuko, Seeking Honor",
+          "qty": 1
+        },
+        {
+          "name": "How to Start a Riot",
+          "qty": 1
+        },
+        {
+          "name": "Overwhelming Victory",
+          "qty": 1
+        },
+        {
+          "name": "Run Amok",
+          "qty": 1
+        },
+        {
+          "name": "Explosive Shot",
+          "qty": 1
+        },
+        {
+          "name": "Hook Swords",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-sparky-sparky-1",
+      "name": "Sparky Sparky (1)",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Sparky Sparky (1)“.",
+      "cards": [
+        {
+          "name": "Combustion Man",
+          "qty": 1
+        },
+        {
+          "name": "Deer-Dog",
+          "qty": 1
+        },
+        {
+          "name": "Earth Rumble Wrestlers",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Cadets",
+          "qty": 1
+        },
+        {
+          "name": "Fire Sages",
+          "qty": 1
+        },
+        {
+          "name": "Ran and Shaw",
+          "qty": 1
+        },
+        {
+          "name": "Zuko, Exiled Prince",
+          "qty": 1
+        },
+        {
+          "name": "Combustion Technique",
+          "qty": 1
+        },
+        {
+          "name": "How to Start a Riot",
+          "qty": 1
+        },
+        {
+          "name": "Bumi Bash",
+          "qty": 1
+        },
+        {
+          "name": "Iroh's Demonstration",
+          "qty": 1
+        },
+        {
+          "name": "War Balloon",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-sparky-sparky-2",
+      "name": "Sparky Sparky (2)",
+      "group": "R",
+      "colors": [
+        "R"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Sparky Sparky (2)“.",
+      "cards": [
+        {
+          "name": "Combustion Man",
+          "qty": 1
+        },
+        {
+          "name": "Deer-Dog",
+          "qty": 1
+        },
+        {
+          "name": "Dragon Moose",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Cadets",
+          "qty": 1
+        },
+        {
+          "name": "Ran and Shaw",
+          "qty": 1
+        },
+        {
+          "name": "Yuyan Archers",
+          "qty": 1
+        },
+        {
+          "name": "Zuko, Exiled Prince",
+          "qty": 1
+        },
+        {
+          "name": "Combustion Technique",
+          "qty": 1
+        },
+        {
+          "name": "Firebending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Overwhelming Victory",
+          "qty": 1
+        },
+        {
+          "name": "Price of Freedom",
+          "qty": 1
+        },
+        {
+          "name": "War Balloon",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Bluff",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Mountain",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    }
+  ]
+}
