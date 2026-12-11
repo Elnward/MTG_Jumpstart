@@ -1,7 +1,14 @@
 {
   "title": "MTG Jumpstart Cube",
   "subtitle": "Deck auswählen, Karten sortieren, fertig.",
-  "colorOrder": ["R", "U", "W", "B", "G", "M"],
+  "colorOrder": [
+    "R",
+    "U",
+    "W",
+    "B",
+    "G",
+    "M"
+  ],
   "sources": [
     "data/marvel-r.json",
     "data/marvel-u.json",
@@ -9,6 +16,12 @@
     "data/marvel-b.json",
     "data/marvel-g.json",
     "data/marvel-m.json",
+    "data/avatar-r.json",
+    "data/avatar-u.json",
+    "data/avatar-w.json",
+    "data/avatar-b.json",
+    "data/avatar-g.json",
+    "data/avatar-m.json",
     "data/custom.json"
   ]
 }
