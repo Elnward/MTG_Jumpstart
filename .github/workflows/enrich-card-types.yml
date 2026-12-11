@@ -7,6 +7,7 @@ on:
     paths:
       - '.github/workflows/enrich-card-types.yml'
       - 'data/marvel-*.json'
+      - 'data/avatar-*.json'
 
 permissions:
   contents: write
@@ -43,7 +44,7 @@ jobs:
               value = value.replace("–", "-").replace("—", "-")
               return re.sub(r"\s+", " ", value).strip().casefold()
 
-          paths = sorted(pathlib.Path("data").glob("marvel-*.json"))
+          paths = sorted([*pathlib.Path("data").glob("marvel-*.json"), *pathlib.Path("data").glob("avatar-*.json")])
           datasets = {path: json.loads(path.read_text(encoding="utf-8")) for path in paths}
           names = sorted({
               item["name"]
@@ -112,7 +113,7 @@ jobs:
                   print(" -", item)
               raise SystemExit(1)
 
-          print(f"Resolved {len(by_name)} unique cards; updated {touched} Marvel data files.")
+          print(f"Resolved {len(by_name)} unique cards; updated {touched} data files.")
           PY
 
       - name: Commit enriched data
@@ -121,7 +122,7 @@ jobs:
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data/marvel-*.json
+          git add data/marvel-*.json data/avatar-*.json
           if git diff --cached --quiet; then
             echo 'No type metadata changed.'
             exit 0
