@@ -19,59 +19,73 @@
       "cards": [
         {
           "name": "Guru Pathik",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hei Bai, Forest Guardian",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Raucous Audience",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Saber-Tooth Moose-Lion",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Walltop Sentries",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Aang's Journey",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Crescent Island Temple",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Kyoshi Island Plaza",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Northern Air Temple",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Southern Air Temple",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "The Spirit Oasis",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Barrels of Blasting Jelly",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         },
         {
           "name": "White Lotus Hideout",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [

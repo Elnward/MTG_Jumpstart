@@ -15,55 +15,68 @@
       "cards": [
         {
           "name": "Avatar Kyoshi, Earthbender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Kingdom Soldier",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Elephant-Mandrill",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Warrior Exemplars",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Raucous Audience",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Suki, Kyoshi Warrior",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Allies at Last",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Cycle of Renewal",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Rocky Rebuke",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Cracked Earth Technique",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Tectonic Split",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Kyoshi Battle Fan",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -85,55 +98,68 @@
       "cards": [
         {
           "name": "Badgermole",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Kingdom General",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Kingdom Soldier",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Frog-Squirrels",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Warrior Exemplars",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rebellious Captives",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Saber-Tooth Moose-Lion",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Toph, Earthbending Master",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Origin of Metalbending",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Rocky Rebuke",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Solid Ground",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Tale of Katara and Toph",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -155,55 +181,68 @@
       "cards": [
         {
           "name": "Animal Attendant",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Diligent Zookeeper",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Eel-Hounds",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Elephant-Mandrill",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Frog-Squirrels",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Ostrich-Horse",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Saber-Tooth Moose-Lion",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Turtle-Duck",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hog-Monkey Rampage",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Origin of Metalbending",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Pillar Launch",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Bison Whistle",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -225,55 +264,68 @@
       "cards": [
         {
           "name": "Aang, A Lot to Learn",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Badgermole",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Bumi, King of Three Trials",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Flopsie, Bumi's Buddy",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Raucous Audience",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Walltop Sentries",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Origin of Metalbending",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Rocky Rebuke",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Bumi's Feast Lecture",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Earthbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Creeping Crystal Coating",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Crystalline Armor",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -295,55 +347,68 @@
       "cards": [
         {
           "name": "Bosco, Just a Bear",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "The Cabbage Merchant",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Elephant-Mandrill",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Foggy Swamp Vinebender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hippo-Cows",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Saber-Tooth Moose-Lion",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Unlucky Cabbage Merchant",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "The Art of Tea",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Rocky Rebuke",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Bumi's Feast Lecture",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Many Partings",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Leaves from the Vine",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -365,55 +430,68 @@
       "cards": [
         {
           "name": "Earth Kingdom General",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Kingdom Soldier",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hippo-Cows",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rebellious Captives",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Toph, the Blind Bandit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Turtle-Duck",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Inspiring Call",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Rocky Rebuke",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Earthbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Explore",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Earthbender Ascension",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Rumble Arena",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -435,55 +513,68 @@
       "cards": [
         {
           "name": "Badgermole",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Kingdom General",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Kingdom Soldier",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Frog-Squirrels",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rebellious Captives",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Toph, the Blind Bandit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rocky Rebuke",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Earthbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Explore",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Solid Ground",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Tale of Katara and Toph",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Rumble Arena",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -505,55 +596,68 @@
       "cards": [
         {
           "name": "Earth Kingdom Soldier",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Foggy Swamp Vinebender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hippo-Cows",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Haru, Hidden Talent",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Suki, Kyoshi Warrior",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Toph, the Blind Bandit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Allies at Last",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Stand United",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Match the Odds",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Descendants' Path",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Mechanical Glider",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Kyoshi Battle Fan",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -575,55 +679,68 @@
       "cards": [
         {
           "name": "Earth Kingdom General",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Kingdom Soldier",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Great Divide Guide",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Haru, Hidden Talent",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hippo-Cows",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Suki, Kyoshi Warrior",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Toph, the Blind Bandit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Walltop Sentries",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Allies at Last",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Origin of Metalbending",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Descendants' Path",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Mechanical Glider",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -645,55 +762,68 @@
       "cards": [
         {
           "name": "The Boulder, Ready to Rumble",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Rumble Wrestlers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hippo-Cows",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Raucous Audience",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rebellious Captives",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Toph, the Blind Bandit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Uncle Iroh",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hog-Monkey Rampage",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Pillar Launch",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Earth Rumble",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Master's Guidance",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Kyoshi Battle Fan",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -715,55 +845,68 @@
       "cards": [
         {
           "name": "Bosco, Just a Bear",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "The Boulder, Ready to Rumble",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "The Earth King",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Rumble Wrestlers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Frog-Squirrels",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Raucous Audience",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Uncle Iroh",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Allies at Last",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Hog-Monkey Rampage",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Origin of Metalbending",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Master's Guidance",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Kyoshi Battle Fan",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -785,55 +928,68 @@
       "cards": [
         {
           "name": "Aang, A Lot to Learn",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Guru Pathik",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rebellious Captives",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Saber-Tooth Moose-Lion",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sparring Dummy",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Walltop Sentries",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Origin of Metalbending",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Rocky Rebuke",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Zuko's Exile",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Cracked Earth Technique",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Shared Roots",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Crystalline Armor",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -855,55 +1011,68 @@
       "cards": [
         {
           "name": "Aang, A Lot to Learn",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Platypus-Bear",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Saber-Tooth Moose-Lion",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sparring Dummy",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Uncle Iroh",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Walltop Sentries",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "The Art of Tea",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Rocky Rebuke",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Zuko's Exile",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Cracked Earth Technique",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "True Ancestry",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Master's Guidance",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Grove",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [

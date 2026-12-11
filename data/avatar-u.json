@@ -15,55 +15,68 @@
       "cards": [
         {
           "name": "Geyser Leaper",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Gran-Gran",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Katara, Waterbending Master",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Master Pakku",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rowdy Snowballers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka, Lateral Strategist",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Turtle-Seals",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Consider",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "It'll Quench Ya!",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Octopus Form",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Sokka's Haiku",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Watery Grasp",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -85,55 +98,68 @@
       "cards": [
         {
           "name": "Dutiful Knowledge Seeker",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Giant Koi",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Knowledge Seeker",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Professor Zei, Anthropologist",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Suspicious Bookcase",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Wan Shi Tong, All-Knowing",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Accumulate Wisdom",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Brainstorm",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Octopus Form",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Zuko's Exile",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Lost in the Spirit World",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Waterbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -155,55 +181,68 @@
       "cards": [
         {
           "name": "The Blue Spirit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Giant Koi",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Glider Kids",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Katara, Bending Prodigy",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Princess Yue",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rowdy Snowballers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Teo, Spirited Glider",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Frantic Search",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Boomerang Basics",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Lost in the Spirit World",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Waterbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Kyoshi Battle Fan",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -225,55 +264,68 @@
       "cards": [
         {
           "name": "Baboon Spirit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Benevolent River Spirit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Dutiful Knowledge Seeker",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Flexible Waterbender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Flying Dolphin-Fish",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Giant Koi",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Knowledge Seeker",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Dramatic Reversal",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "It'll Quench Ya!",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Octopus Form",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Lost in the Spirit World",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "The Spirit Oasis",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -295,55 +347,68 @@
       "cards": [
         {
           "name": "Flying Dolphin-Fish",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Giant Koi",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rowdy Snowballers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Serpent of the Pass",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Tui and La, Moon and Ocean",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Turtle-Seals",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Octopus Form",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Unagi's Spray",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Honest Work",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Coastal Piracy",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Invasion Submersible",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         },
         {
           "name": "White Lotus Hideout",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -365,55 +430,68 @@
       "cards": [
         {
           "name": "Forecasting Fortune Teller",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Giant Koi",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Iguana Parrot",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Katara, Bending Prodigy",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Professor Zei, Anthropologist",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Serpent of the Pass",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Turtle-Seals",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Dramatic Reversal",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Unagi's Spray",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Crashing Wave",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Waterbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Nightmares and Daydreams",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -435,55 +513,68 @@
       "cards": [
         {
           "name": "Geyser Leaper",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Iguana Parrot",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Master Pakku",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Katara, Bending Prodigy",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Professor Zei, Anthropologist",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Serpent of the Pass",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Teo, Spirited Glider",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Consider",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Lost Days",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Octopus Form",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Waterbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Nightmares and Daydreams",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -505,55 +596,68 @@
       "cards": [
         {
           "name": "Giant Koi",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Glider Kids",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Gran-Gran",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Iguana Parrot",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Katara, Seeking Revenge",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Platypus-Bear",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Accumulate Wisdom",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "It'll Quench Ya!",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Octopus Form",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Whirlwind Technique",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Boomerang Basics",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Chakra Meditation",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -575,55 +679,68 @@
       "cards": [
         {
           "name": "Geyser Leaper",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Gran-Gran",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Iguana Parrot",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Katara, Seeking Revenge",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Master Pakku",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Platypus-Bear",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Accumulate Wisdom",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Octopus Form",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Lost Days",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Whirlwind Technique",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Waterbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Chakra Meditation",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -645,55 +762,68 @@
       "cards": [
         {
           "name": "Cat-Owl",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Flying Dolphin-Fish",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Forecasting Fortune Teller",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Giant Koi",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Messenger Hawk",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "The Mechanist, Aerial Artisan",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka, Lateral Strategist",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Teo, Spirited Glider",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka's Haiku",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Boomerang Basics",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Watery Grasp",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Mechanical Glider",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -715,55 +845,68 @@
       "cards": [
         {
           "name": "Benevolent River Spirit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Cat-Owl",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Flying Dolphin-Fish",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Giant Koi",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Messenger Hawk",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka, Lateral Strategist",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Teo, Spirited Glider",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Yue, the Moon Spirit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Frantic Search",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Octopus Form",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Boomerang Basics",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Watery Grasp",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -785,55 +928,68 @@
       "cards": [
         {
           "name": "Forecasting Fortune Teller",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Gran-Gran",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Katara, Bending Prodigy",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Messenger Hawk",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Otter-Penguin",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rowdy Snowballers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Turtle-Seals",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Consider",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Waterbender's Restoration",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Whirlwind Technique",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Waterbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Coastal Piracy",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -855,55 +1011,68 @@
       "cards": [
         {
           "name": "The Blue Spirit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Knowledge Seeker",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Messenger Hawk",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Otter-Penguin",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rowdy Snowballers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka, Lateral Strategist",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Tiger-Seal",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Turtle-Seals",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Consider",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "It'll Quench Ya!",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Sokka's Haiku",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Whirlwind Technique",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Thriving Isle",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [

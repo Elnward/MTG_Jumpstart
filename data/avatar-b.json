@@ -15,55 +15,68 @@
       "cards": [
         {
           "name": "Azula, Ruthless Firebender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Canyon Crawler",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Corrupt Court Official",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Dai Li Censor",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Ambushers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Navy Trebuchet",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Lo and Li, Twin Tutors",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Azula Always Lies",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Sold Out",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Dai Li Indoctrination",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Dark Deal",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Epic Downfall",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -85,55 +98,68 @@
       "cards": [
         {
           "name": "Beetle-Headed Merchants",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Callous Inspector",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Canyon Crawler",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Corrupt Court Official",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Lord Ozai",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Ambushers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Navy Trebuchet",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zhao, Ruthless Admiral",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Heartless Act",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Deadly Precision",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Ozai's Cruelty",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Scarring Memories",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -155,55 +181,68 @@
       "cards": [
         {
           "name": "Corrupt Court Official",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Dai Li Censor",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Ambushers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Gilacorn",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hama, the Bloodbender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Joo Dee, One of Many",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Lo and Li, Royal Advisors",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Long Feng, Grand Secretariat",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sold Out",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Dai Li Indoctrination",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Deadly Precision",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Ozai's Cruelty",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -225,55 +264,68 @@
       "cards": [
         {
           "name": "Azula, On the Hunt",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Canyon Crawler",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hei Bai, Spirit of Balance",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Joo Dee, One of Many",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Koh, the Face Stealer",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Pirate Peddlers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Pretending Poxbearers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Purple Pentapus",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko's Conviction",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Deadly Precision",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Desperate Plea",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Ruinous Waterbending",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -295,55 +347,68 @@
       "cards": [
         {
           "name": "Beetle-Headed Merchants",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Callous Inspector",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Canyon Crawler",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Engineer",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Navy Trebuchet",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Merchant of Many Hats",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Pretending Poxbearers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Heartless Act",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Deadly Precision",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "The Fire Nation Drill",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Fire Nation Warship",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Tundra Tank",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -365,55 +430,68 @@
       "cards": [
         {
           "name": "Azula, On the Hunt",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Beetle-Headed Merchants",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Giant Fly",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "June, Bounty Hunter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Nyla, Shirshu Sleuth",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Pirate Peddlers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Pretending Poxbearers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Purple Pentapus",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sold Out",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Zuko's Conviction",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Deadly Precision",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Bastion of Remembrance",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -435,55 +513,68 @@
       "cards": [
         {
           "name": "Azula, On the Hunt",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Callous Inspector",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Navy Trebuchet",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "June, Bounty Hunter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Nyla, Shirshu Sleuth",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Pirate Peddlers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Pretending Poxbearers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zhao, Ruthless Admiral",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sold Out",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Deadly Precision",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Bastion of Remembrance",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Obsessive Pursuit",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -505,55 +596,68 @@
       "cards": [
         {
           "name": "Beetle-Headed Merchants",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Elephant-Rat",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Foggy Swamp Hunters",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "June, Bounty Hunter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Katara, Seeking Revenge",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Messenger Hawk",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Purple Pentapus",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Raven Eagle",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Deadly Precision",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Desperate Plea",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Diresight",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Epic Downfall",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -575,55 +679,68 @@
       "cards": [
         {
           "name": "Beetle-Headed Merchants",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Foggy Swamp Hunters",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Gilacorn",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "June, Bounty Hunter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Katara, Seeking Revenge",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Messenger Hawk",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Raven Eagle",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Ruthless Waterbender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Azula Always Lies",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Deadly Precision",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Diresight",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Swampsnare Trap",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -645,55 +762,68 @@
       "cards": [
         {
           "name": "Beetle-Headed Merchants",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Buzzard-Wasp Colony",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Callous Inspector",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Elephant-Rat",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Salvagers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hog-Monkey",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Long Feng, Grand Secretariat",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko, Seeking Honor",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Azula Always Lies",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Dai Li Indoctrination",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Epic Downfall",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Feed the Swarm",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -715,55 +845,68 @@
       "cards": [
         {
           "name": "Buzzard-Wasp Colony",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Village Ruffians",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Elephant-Rat",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Salvagers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Gilacorn",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hog-Monkey",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Long Feng, Grand Secretariat",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko, Seeking Honor",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fatal Fissure",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Heartless Act",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Dai Li Indoctrination",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Deadly Precision",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -785,55 +928,68 @@
       "cards": [
         {
           "name": "Azula, On the Hunt",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Buzzard-Wasp Colony",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Canyon Crawler",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Ambushers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Merchant of Many Hats",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Pirate Peddlers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Purple Pentapus",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Ruthless Waterbender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Azula Always Lies",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Heartless Act",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Sold Out",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Fire Nation Occupation",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -855,55 +1011,68 @@
       "cards": [
         {
           "name": "Azula, On the Hunt",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Beetle-Headed Merchants",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Callous Inspector",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Canyon Crawler",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Ambushers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Joo Dee, One of Many",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Merchant of Many Hats",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zhao, Ruthless Admiral",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Azula Always Lies",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Heartless Act",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Deadly Precision",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Fire Nation Occupation",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Moor",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [

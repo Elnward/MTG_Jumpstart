@@ -15,55 +15,68 @@
       "cards": [
         {
           "name": "Aang, Airbending Master",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Appa, Loyal Sky Bison",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Invasion Reinforcements",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kindly Customer",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Koala-Sheep",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Warriors",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Momo, Rambunctious Rascal",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Water Tribe Captain",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Airbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Cloudshift",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Enter the Avatar State",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Path to Redemption",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -85,55 +98,68 @@
       "cards": [
         {
           "name": "Aardvark Sloth",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Kingdom Protectors",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Glider Kids",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Inspired Insurgent",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Master Piandao",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka, Swordmaster",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Battle Fan",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Meteor Sword",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Trusty Boomerang",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Razor Rings",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Sokka's Sword Training",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Duelist's Heritage",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -155,55 +181,68 @@
       "cards": [
         {
           "name": "Aang, the Last Airbender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Appa, Loyal Sky Bison",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Glider Kids",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Invasion Reinforcements",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jeong Jeong's Deserters",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Koala-Sheep",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Monk Gyatso",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rabaroo Troop",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Airbender's Reversal",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Airbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Airbender Ascension",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Path to Redemption",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -225,55 +264,68 @@
       "cards": [
         {
           "name": "The Duke, Rebel Sentry",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Inspired Insurgent",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jeong Jeong's Deserters",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jet, Rebel Leader",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Pipsqueak, Rebel Strongarm",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rabaroo Troop",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Toucan-Puffin",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Wandering Musicians",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Acrobatic Leap",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Valorous Stance",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Path to Redemption",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Hook Swords",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -295,55 +347,68 @@
       "cards": [
         {
           "name": "Invasion Reinforcements",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Warrior Guard",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Warriors",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rabaroo Troop",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka, Lateral Strategist",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Suki, Kyoshi Captain",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Toucan-Puffin",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka's Sword Training",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Valorous Stance",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Path to Redemption",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Team Avatar",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Kyoshi Battle Fan",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -365,55 +430,68 @@
       "cards": [
         {
           "name": "The Duke, Rebel Sentry",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Glider Kids",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jet, Freedom Fighter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Warrior Guard",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Warriors",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka, Lateral Strategist",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "South Pole Voyager",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Suki, Kyoshi Warrior",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fancy Footwork",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Sokka's Sword Training",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Path to Redemption",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Mechanical Glider",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -435,55 +513,68 @@
       "cards": [
         {
           "name": "The Duke, Rebel Sentry",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Glider Kids",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Inspired Insurgent",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jet, Rebel Leader",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Warriors",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka, Lateral Strategist",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "South Pole Voyager",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Suki, Kyoshi Warrior",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Acrobatic Leap",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Fancy Footwork",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Razor Rings",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Mechanical Glider",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -505,55 +596,68 @@
       "cards": [
         {
           "name": "Aang, the Last Airbender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Air Nomad Student",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Appa, Loyal Sky Bison",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kindly Customer",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Koala-Sheep",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Momo, Friendly Flier",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rabaroo Troop",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Toucan-Puffin",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Airbending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Yip Yip!",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Path to Redemption",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Glider Staff",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -575,55 +679,68 @@
       "cards": [
         {
           "name": "Aang, the Last Airbender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Air Nomad Student",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Appa, Loyal Sky Bison",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Glider Kids",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Inspired Insurgent",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jeong Jeong's Deserters",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Momo, Friendly Flier",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Water Tribe Captain",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Yip Yip!",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Tale of Momo",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Path to Redemption",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Glider Staff",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -645,55 +762,68 @@
       "cards": [
         {
           "name": "Aang, A Lot to Learn",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hei Bai, Spirit of Balance",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Invasion Reinforcements",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Koala-Sheep",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Pretending Poxbearers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rabaroo Troop",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Suki, Courageous Rescuer",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Vengeful Villagers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Acrobatic Leap",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Sandbenders' Storm",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "That's Rough Buddy",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Path to Redemption",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -715,55 +845,68 @@
       "cards": [
         {
           "name": "Aardvark Sloth",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Aang, A Lot to Learn",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Curious Farm Animals",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hei Bai, Spirit of Balance",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jeong Jeong's Deserters",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Pretending Poxbearers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rabaroo Troop",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Suki, Courageous Rescuer",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka's Sword Training",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "That's Rough Buddy",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Destined Confrontation",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Path to Redemption",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -785,55 +928,68 @@
       "cards": [
         {
           "name": "Aang, the Last Airbender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Appa, Loyal Sky Bison",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Glider Kids",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Inspired Insurgent",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Invasion Reinforcements",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jeong Jeong's Deserters",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Warriors",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Momo, Rambunctious Rascal",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Airbender's Reversal",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Razor Rings",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Stand United",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Tale of Momo",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -855,55 +1011,68 @@
       "cards": [
         {
           "name": "Appa, Loyal Sky Bison",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Hakoda, Selfless Commander",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Glider Kids",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Inspired Insurgent",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Warrior Guard",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Kyoshi Warriors",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Momo, Rambunctious Rascal",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Sokka, Lateral Strategist",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Duelist's Heritage",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Path to Redemption",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Stand United",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "That's Rough Buddy",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Thriving Heath",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [

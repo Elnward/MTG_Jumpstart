@@ -15,55 +15,68 @@
       "cards": [
         {
           "name": "Avatar Roku, Firebender",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Boar-q-pine",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fang, Roku's Companion",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Sages",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jeong Jeong, the Deserter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Loyal Fire Sage",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Yuyan Archers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Firebending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Frantic Confrontation",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Roku's Mastery",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Crescent Island Temple",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         },
         {
           "name": "White Lotus Hideout",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -85,55 +98,68 @@
       "cards": [
         {
           "name": "Dragon Moose",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Mai, Jaded Edge",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Mongoose Lizard",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Yuyan Archers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko, Firebending Master",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Firebending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Fire Nation Attacks",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Fists of Flame",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Frantic Confrontation",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Lightning Strike",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Lost in Memories",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "War Balloon",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -155,55 +181,68 @@
       "cards": [
         {
           "name": "Firebending Student",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Longshot, Rebel Bowman",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Mai, Jaded Edge",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Ty Lee, Artful Acrobat",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko, Seeking Honor",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Cunning Maneuver",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Fire Nation Attacks",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Firebending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Fists of Flame",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "How to Start a Riot",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Lightning Strike",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Storm of Memories",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -225,55 +264,68 @@
       "cards": [
         {
           "name": "Boar-q-pine",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Deserter's Disciple",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jeong Jeong, the Deserter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Iroh, Dragon of the West",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Mongoose Lizard",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Tiger-Dillo",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko, Seeking Honor",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Bolt Bend",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Firebending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Cathartic Reunion",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Fiery Confluence",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Iroh's Demonstration",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -295,59 +347,73 @@
       "cards": [
         {
           "name": "Chong and Lily, Nomads",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Freedom Fighter Recruit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Moku, Meandering Drummer",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Mongoose Lizard",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rough Rhino Cavalry",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Ty Lee, Artful Acrobat",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Wandering Musicians",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Cunning Maneuver",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Bumi Bash",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Explosive Shot",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "The Cave of Two Lovers",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Founding of Omashu",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Secret Tunnel",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -369,55 +435,68 @@
       "cards": [
         {
           "name": "Dragon Moose",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Cadets",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Sages",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jeong Jeong, the Deserter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Loyal Fire Sage",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko, Exiled Prince",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Cunning Maneuver",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Firebending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Lightning Strike",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Roku's Mastery",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Reckless Blaze",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Firebender Ascension",
-          "qty": 1
+          "qty": 1,
+          "type": "Enchantment"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -439,55 +518,68 @@
       "cards": [
         {
           "name": "Fire Nation Cadets",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jeong Jeong, the Deserter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Loyal Fire Sage",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Moku, Meandering Drummer",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rough Rhino Cavalry",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Yuyan Archers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko, Exiled Prince",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Combustion Technique",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Cunning Maneuver",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Firebending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Fire Nation Attacks",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Reckless Blaze",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -509,55 +601,68 @@
       "cards": [
         {
           "name": "Deserter's Disciple",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Rumble Wrestlers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fang, Roku's Companion",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Raider",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Mongoose Lizard",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Rough Rhino Cavalry",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Tiger-Dillo",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Uncle Iroh",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Firebending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Cathartic Reunion",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Iroh's Demonstration",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Twin Blades",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -579,55 +684,68 @@
       "cards": [
         {
           "name": "Combustion Man",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fang, Roku's Companion",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Raider",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Freedom Fighter Recruit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Komodo Rhino",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Mongoose Lizard",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Tiger-Dillo",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Uncle Iroh",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Firebending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Hog-Monkey Rampage",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "How to Start a Riot",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Cathartic Reunion",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -649,55 +767,68 @@
       "cards": [
         {
           "name": "Freedom Fighter Recruit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jet, Freedom Fighter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Longshot, Rebel Bowman",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Smellerbee, Rebel Fighter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Treetop Freedom Fighters",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Yuyan Archers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko, Seeking Honor",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Cunning Maneuver",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Fire Nation Attacks",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "How to Start a Riot",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Bumi Bash",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Explosive Shot",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -719,55 +850,68 @@
       "cards": [
         {
           "name": "Deserter's Disciple",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Freedom Fighter Recruit",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Jet, Freedom Fighter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Longshot, Rebel Bowman",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Smellerbee, Rebel Fighter",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Treetop Freedom Fighters",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko, Seeking Honor",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "How to Start a Riot",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Overwhelming Victory",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Run Amok",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Explosive Shot",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Hook Swords",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -789,55 +933,68 @@
       "cards": [
         {
           "name": "Combustion Man",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Deer-Dog",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Earth Rumble Wrestlers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Cadets",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Sages",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Ran and Shaw",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko, Exiled Prince",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Combustion Technique",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "How to Start a Riot",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Bumi Bash",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "Iroh's Demonstration",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "War Balloon",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
@@ -859,55 +1016,68 @@
       "cards": [
         {
           "name": "Combustion Man",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Deer-Dog",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Dragon Moose",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Fire Nation Cadets",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Ran and Shaw",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Yuyan Archers",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Zuko, Exiled Prince",
-          "qty": 1
+          "qty": 1,
+          "type": "Creature"
         },
         {
           "name": "Combustion Technique",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Firebending Lesson",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Overwhelming Victory",
-          "qty": 1
+          "qty": 1,
+          "type": "Instant"
         },
         {
           "name": "Price of Freedom",
-          "qty": 1
+          "qty": 1,
+          "type": "Sorcery"
         },
         {
           "name": "War Balloon",
-          "qty": 1
+          "qty": 1,
+          "type": "Artifact"
         },
         {
           "name": "Thriving Bluff",
-          "qty": 1
+          "qty": 1,
+          "type": "Land"
         }
       ],
       "lands": [
