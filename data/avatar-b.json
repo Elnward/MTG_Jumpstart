@@ -1,0 +1,918 @@
+{
+  "collection": "Magic: The Gathering | Avatar: The Last Airbender Jumpstart",
+  "setCode": "TLE",
+  "group": "B",
+  "source": "https://magic.wizards.com/en/news/announcements/avatar-the-last-airbender-jumpstart-booster-themes",
+  "decks": [
+    {
+      "id": "avatar-azula",
+      "name": "Azula",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Azula“.",
+      "cards": [
+        {
+          "name": "Azula, Ruthless Firebender",
+          "qty": 1
+        },
+        {
+          "name": "Canyon Crawler",
+          "qty": 1
+        },
+        {
+          "name": "Corrupt Court Official",
+          "qty": 1
+        },
+        {
+          "name": "Dai Li Censor",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Ambushers",
+          "qty": 1
+        },
+        {
+          "name": "Fire Navy Trebuchet",
+          "qty": 1
+        },
+        {
+          "name": "Lo and Li, Twin Tutors",
+          "qty": 1
+        },
+        {
+          "name": "Azula Always Lies",
+          "qty": 1
+        },
+        {
+          "name": "Sold Out",
+          "qty": 1
+        },
+        {
+          "name": "Dai Li Indoctrination",
+          "qty": 1
+        },
+        {
+          "name": "Dark Deal",
+          "qty": 1
+        },
+        {
+          "name": "Epic Downfall",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-ozai",
+      "name": "Ozai",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Ozai“.",
+      "cards": [
+        {
+          "name": "Beetle-Headed Merchants",
+          "qty": 1
+        },
+        {
+          "name": "Callous Inspector",
+          "qty": 1
+        },
+        {
+          "name": "Canyon Crawler",
+          "qty": 1
+        },
+        {
+          "name": "Corrupt Court Official",
+          "qty": 1
+        },
+        {
+          "name": "Fire Lord Ozai",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Ambushers",
+          "qty": 1
+        },
+        {
+          "name": "Fire Navy Trebuchet",
+          "qty": 1
+        },
+        {
+          "name": "Zhao, Ruthless Admiral",
+          "qty": 1
+        },
+        {
+          "name": "Heartless Act",
+          "qty": 1
+        },
+        {
+          "name": "Deadly Precision",
+          "qty": 1
+        },
+        {
+          "name": "Ozai's Cruelty",
+          "qty": 1
+        },
+        {
+          "name": "Scarring Memories",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-bad-advice",
+      "name": "Bad Advice",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Bad Advice“.",
+      "cards": [
+        {
+          "name": "Corrupt Court Official",
+          "qty": 1
+        },
+        {
+          "name": "Dai Li Censor",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Ambushers",
+          "qty": 1
+        },
+        {
+          "name": "Gilacorn",
+          "qty": 1
+        },
+        {
+          "name": "Hama, the Bloodbender",
+          "qty": 1
+        },
+        {
+          "name": "Joo Dee, One of Many",
+          "qty": 1
+        },
+        {
+          "name": "Lo and Li, Royal Advisors",
+          "qty": 1
+        },
+        {
+          "name": "Long Feng, Grand Secretariat",
+          "qty": 1
+        },
+        {
+          "name": "Sold Out",
+          "qty": 1
+        },
+        {
+          "name": "Dai Li Indoctrination",
+          "qty": 1
+        },
+        {
+          "name": "Deadly Precision",
+          "qty": 1
+        },
+        {
+          "name": "Ozai's Cruelty",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-nightmares",
+      "name": "Nightmares",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Nightmares“.",
+      "cards": [
+        {
+          "name": "Azula, On the Hunt",
+          "qty": 1
+        },
+        {
+          "name": "Canyon Crawler",
+          "qty": 1
+        },
+        {
+          "name": "Hei Bai, Spirit of Balance",
+          "qty": 1
+        },
+        {
+          "name": "Joo Dee, One of Many",
+          "qty": 1
+        },
+        {
+          "name": "Koh, the Face Stealer",
+          "qty": 1
+        },
+        {
+          "name": "Pirate Peddlers",
+          "qty": 1
+        },
+        {
+          "name": "Pretending Poxbearers",
+          "qty": 1
+        },
+        {
+          "name": "Purple Pentapus",
+          "qty": 1
+        },
+        {
+          "name": "Zuko's Conviction",
+          "qty": 1
+        },
+        {
+          "name": "Deadly Precision",
+          "qty": 1
+        },
+        {
+          "name": "Desperate Plea",
+          "qty": 1
+        },
+        {
+          "name": "Ruinous Waterbending",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-siege-engines",
+      "name": "Siege Engines",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Siege Engines“.",
+      "cards": [
+        {
+          "name": "Beetle-Headed Merchants",
+          "qty": 1
+        },
+        {
+          "name": "Callous Inspector",
+          "qty": 1
+        },
+        {
+          "name": "Canyon Crawler",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Engineer",
+          "qty": 1
+        },
+        {
+          "name": "Fire Navy Trebuchet",
+          "qty": 1
+        },
+        {
+          "name": "Merchant of Many Hats",
+          "qty": 1
+        },
+        {
+          "name": "Pretending Poxbearers",
+          "qty": 1
+        },
+        {
+          "name": "Heartless Act",
+          "qty": 1
+        },
+        {
+          "name": "Deadly Precision",
+          "qty": 1
+        },
+        {
+          "name": "The Fire Nation Drill",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Warship",
+          "qty": 1
+        },
+        {
+          "name": "Tundra Tank",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-bounty-hunter-1",
+      "name": "Bounty Hunter (1)",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Bounty Hunter (1)“.",
+      "cards": [
+        {
+          "name": "Azula, On the Hunt",
+          "qty": 1
+        },
+        {
+          "name": "Beetle-Headed Merchants",
+          "qty": 1
+        },
+        {
+          "name": "Giant Fly",
+          "qty": 1
+        },
+        {
+          "name": "June, Bounty Hunter",
+          "qty": 1
+        },
+        {
+          "name": "Nyla, Shirshu Sleuth",
+          "qty": 1
+        },
+        {
+          "name": "Pirate Peddlers",
+          "qty": 1
+        },
+        {
+          "name": "Pretending Poxbearers",
+          "qty": 1
+        },
+        {
+          "name": "Purple Pentapus",
+          "qty": 1
+        },
+        {
+          "name": "Sold Out",
+          "qty": 1
+        },
+        {
+          "name": "Zuko's Conviction",
+          "qty": 1
+        },
+        {
+          "name": "Deadly Precision",
+          "qty": 1
+        },
+        {
+          "name": "Bastion of Remembrance",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-bounty-hunter-2",
+      "name": "Bounty Hunter (2)",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Bounty Hunter (2)“.",
+      "cards": [
+        {
+          "name": "Azula, On the Hunt",
+          "qty": 1
+        },
+        {
+          "name": "Callous Inspector",
+          "qty": 1
+        },
+        {
+          "name": "Fire Navy Trebuchet",
+          "qty": 1
+        },
+        {
+          "name": "June, Bounty Hunter",
+          "qty": 1
+        },
+        {
+          "name": "Nyla, Shirshu Sleuth",
+          "qty": 1
+        },
+        {
+          "name": "Pirate Peddlers",
+          "qty": 1
+        },
+        {
+          "name": "Pretending Poxbearers",
+          "qty": 1
+        },
+        {
+          "name": "Zhao, Ruthless Admiral",
+          "qty": 1
+        },
+        {
+          "name": "Sold Out",
+          "qty": 1
+        },
+        {
+          "name": "Deadly Precision",
+          "qty": 1
+        },
+        {
+          "name": "Bastion of Remembrance",
+          "qty": 1
+        },
+        {
+          "name": "Obsessive Pursuit",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-hunting-1",
+      "name": "Hunting (1)",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Hunting (1)“.",
+      "cards": [
+        {
+          "name": "Beetle-Headed Merchants",
+          "qty": 1
+        },
+        {
+          "name": "Elephant-Rat",
+          "qty": 1
+        },
+        {
+          "name": "Foggy Swamp Hunters",
+          "qty": 1
+        },
+        {
+          "name": "June, Bounty Hunter",
+          "qty": 1
+        },
+        {
+          "name": "Katara, Seeking Revenge",
+          "qty": 1
+        },
+        {
+          "name": "Messenger Hawk",
+          "qty": 1
+        },
+        {
+          "name": "Purple Pentapus",
+          "qty": 1
+        },
+        {
+          "name": "Raven Eagle",
+          "qty": 1
+        },
+        {
+          "name": "Deadly Precision",
+          "qty": 1
+        },
+        {
+          "name": "Desperate Plea",
+          "qty": 1
+        },
+        {
+          "name": "Diresight",
+          "qty": 1
+        },
+        {
+          "name": "Epic Downfall",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-hunting-2",
+      "name": "Hunting (2)",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Hunting (2)“.",
+      "cards": [
+        {
+          "name": "Beetle-Headed Merchants",
+          "qty": 1
+        },
+        {
+          "name": "Foggy Swamp Hunters",
+          "qty": 1
+        },
+        {
+          "name": "Gilacorn",
+          "qty": 1
+        },
+        {
+          "name": "June, Bounty Hunter",
+          "qty": 1
+        },
+        {
+          "name": "Katara, Seeking Revenge",
+          "qty": 1
+        },
+        {
+          "name": "Messenger Hawk",
+          "qty": 1
+        },
+        {
+          "name": "Raven Eagle",
+          "qty": 1
+        },
+        {
+          "name": "Ruthless Waterbender",
+          "qty": 1
+        },
+        {
+          "name": "Azula Always Lies",
+          "qty": 1
+        },
+        {
+          "name": "Deadly Precision",
+          "qty": 1
+        },
+        {
+          "name": "Diresight",
+          "qty": 1
+        },
+        {
+          "name": "Swampsnare Trap",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-reinforced-1",
+      "name": "Reinforced (1)",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Reinforced (1)“.",
+      "cards": [
+        {
+          "name": "Beetle-Headed Merchants",
+          "qty": 1
+        },
+        {
+          "name": "Buzzard-Wasp Colony",
+          "qty": 1
+        },
+        {
+          "name": "Callous Inspector",
+          "qty": 1
+        },
+        {
+          "name": "Elephant-Rat",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Salvagers",
+          "qty": 1
+        },
+        {
+          "name": "Hog-Monkey",
+          "qty": 1
+        },
+        {
+          "name": "Long Feng, Grand Secretariat",
+          "qty": 1
+        },
+        {
+          "name": "Zuko, Seeking Honor",
+          "qty": 1
+        },
+        {
+          "name": "Azula Always Lies",
+          "qty": 1
+        },
+        {
+          "name": "Dai Li Indoctrination",
+          "qty": 1
+        },
+        {
+          "name": "Epic Downfall",
+          "qty": 1
+        },
+        {
+          "name": "Feed the Swarm",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-reinforced-2",
+      "name": "Reinforced (2)",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Reinforced (2)“.",
+      "cards": [
+        {
+          "name": "Buzzard-Wasp Colony",
+          "qty": 1
+        },
+        {
+          "name": "Earth Village Ruffians",
+          "qty": 1
+        },
+        {
+          "name": "Elephant-Rat",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Salvagers",
+          "qty": 1
+        },
+        {
+          "name": "Gilacorn",
+          "qty": 1
+        },
+        {
+          "name": "Hog-Monkey",
+          "qty": 1
+        },
+        {
+          "name": "Long Feng, Grand Secretariat",
+          "qty": 1
+        },
+        {
+          "name": "Zuko, Seeking Honor",
+          "qty": 1
+        },
+        {
+          "name": "Fatal Fissure",
+          "qty": 1
+        },
+        {
+          "name": "Heartless Act",
+          "qty": 1
+        },
+        {
+          "name": "Dai Li Indoctrination",
+          "qty": 1
+        },
+        {
+          "name": "Deadly Precision",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-relentless-1",
+      "name": "Relentless (1)",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Relentless (1)“.",
+      "cards": [
+        {
+          "name": "Azula, On the Hunt",
+          "qty": 1
+        },
+        {
+          "name": "Buzzard-Wasp Colony",
+          "qty": 1
+        },
+        {
+          "name": "Canyon Crawler",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Ambushers",
+          "qty": 1
+        },
+        {
+          "name": "Merchant of Many Hats",
+          "qty": 1
+        },
+        {
+          "name": "Pirate Peddlers",
+          "qty": 1
+        },
+        {
+          "name": "Purple Pentapus",
+          "qty": 1
+        },
+        {
+          "name": "Ruthless Waterbender",
+          "qty": 1
+        },
+        {
+          "name": "Azula Always Lies",
+          "qty": 1
+        },
+        {
+          "name": "Heartless Act",
+          "qty": 1
+        },
+        {
+          "name": "Sold Out",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Occupation",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-relentless-2",
+      "name": "Relentless (2)",
+      "group": "B",
+      "colors": [
+        "B"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Relentless (2)“.",
+      "cards": [
+        {
+          "name": "Azula, On the Hunt",
+          "qty": 1
+        },
+        {
+          "name": "Beetle-Headed Merchants",
+          "qty": 1
+        },
+        {
+          "name": "Callous Inspector",
+          "qty": 1
+        },
+        {
+          "name": "Canyon Crawler",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Ambushers",
+          "qty": 1
+        },
+        {
+          "name": "Joo Dee, One of Many",
+          "qty": 1
+        },
+        {
+          "name": "Merchant of Many Hats",
+          "qty": 1
+        },
+        {
+          "name": "Zhao, Ruthless Admiral",
+          "qty": 1
+        },
+        {
+          "name": "Azula Always Lies",
+          "qty": 1
+        },
+        {
+          "name": "Heartless Act",
+          "qty": 1
+        },
+        {
+          "name": "Deadly Precision",
+          "qty": 1
+        },
+        {
+          "name": "Fire Nation Occupation",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Moor",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Swamp",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    }
+  ]
+}
