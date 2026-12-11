@@ -1,0 +1,918 @@
+{
+  "collection": "Magic: The Gathering | Avatar: The Last Airbender Jumpstart",
+  "setCode": "TLE",
+  "group": "G",
+  "source": "https://magic.wizards.com/en/news/announcements/avatar-the-last-airbender-jumpstart-booster-themes",
+  "decks": [
+    {
+      "id": "avatar-kyoshi",
+      "name": "Kyoshi",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Kyoshi“.",
+      "cards": [
+        {
+          "name": "Avatar Kyoshi, Earthbender",
+          "qty": 1
+        },
+        {
+          "name": "Earth Kingdom Soldier",
+          "qty": 1
+        },
+        {
+          "name": "Elephant-Mandrill",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Warrior Exemplars",
+          "qty": 1
+        },
+        {
+          "name": "Raucous Audience",
+          "qty": 1
+        },
+        {
+          "name": "Suki, Kyoshi Warrior",
+          "qty": 1
+        },
+        {
+          "name": "Allies at Last",
+          "qty": 1
+        },
+        {
+          "name": "Cycle of Renewal",
+          "qty": 1
+        },
+        {
+          "name": "Rocky Rebuke",
+          "qty": 1
+        },
+        {
+          "name": "Cracked Earth Technique",
+          "qty": 1
+        },
+        {
+          "name": "Tectonic Split",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Battle Fan",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-toph",
+      "name": "Toph",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Toph“.",
+      "cards": [
+        {
+          "name": "Badgermole",
+          "qty": 1
+        },
+        {
+          "name": "Earth Kingdom General",
+          "qty": 1
+        },
+        {
+          "name": "Earth Kingdom Soldier",
+          "qty": 1
+        },
+        {
+          "name": "Frog-Squirrels",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Warrior Exemplars",
+          "qty": 1
+        },
+        {
+          "name": "Rebellious Captives",
+          "qty": 1
+        },
+        {
+          "name": "Saber-Tooth Moose-Lion",
+          "qty": 1
+        },
+        {
+          "name": "Toph, Earthbending Master",
+          "qty": 1
+        },
+        {
+          "name": "Origin of Metalbending",
+          "qty": 1
+        },
+        {
+          "name": "Rocky Rebuke",
+          "qty": 1
+        },
+        {
+          "name": "Solid Ground",
+          "qty": 1
+        },
+        {
+          "name": "Tale of Katara and Toph",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-at-the-zoo",
+      "name": "At the Zoo",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „At the Zoo“.",
+      "cards": [
+        {
+          "name": "Animal Attendant",
+          "qty": 1
+        },
+        {
+          "name": "Diligent Zookeeper",
+          "qty": 1
+        },
+        {
+          "name": "Eel-Hounds",
+          "qty": 1
+        },
+        {
+          "name": "Elephant-Mandrill",
+          "qty": 1
+        },
+        {
+          "name": "Frog-Squirrels",
+          "qty": 1
+        },
+        {
+          "name": "Ostrich-Horse",
+          "qty": 1
+        },
+        {
+          "name": "Saber-Tooth Moose-Lion",
+          "qty": 1
+        },
+        {
+          "name": "Turtle-Duck",
+          "qty": 1
+        },
+        {
+          "name": "Hog-Monkey Rampage",
+          "qty": 1
+        },
+        {
+          "name": "Origin of Metalbending",
+          "qty": 1
+        },
+        {
+          "name": "Pillar Launch",
+          "qty": 1
+        },
+        {
+          "name": "Bison Whistle",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-bumi",
+      "name": "Bumi",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Bumi“.",
+      "cards": [
+        {
+          "name": "Aang, A Lot to Learn",
+          "qty": 1
+        },
+        {
+          "name": "Badgermole",
+          "qty": 1
+        },
+        {
+          "name": "Bumi, King of Three Trials",
+          "qty": 1
+        },
+        {
+          "name": "Flopsie, Bumi's Buddy",
+          "qty": 1
+        },
+        {
+          "name": "Raucous Audience",
+          "qty": 1
+        },
+        {
+          "name": "Walltop Sentries",
+          "qty": 1
+        },
+        {
+          "name": "Origin of Metalbending",
+          "qty": 1
+        },
+        {
+          "name": "Rocky Rebuke",
+          "qty": 1
+        },
+        {
+          "name": "Bumi's Feast Lecture",
+          "qty": 1
+        },
+        {
+          "name": "Earthbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Creeping Crystal Coating",
+          "qty": 1
+        },
+        {
+          "name": "Crystalline Armor",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-cabbages",
+      "name": "Cabbages",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Cabbages“.",
+      "cards": [
+        {
+          "name": "Bosco, Just a Bear",
+          "qty": 1
+        },
+        {
+          "name": "The Cabbage Merchant",
+          "qty": 1
+        },
+        {
+          "name": "Elephant-Mandrill",
+          "qty": 1
+        },
+        {
+          "name": "Foggy Swamp Vinebender",
+          "qty": 1
+        },
+        {
+          "name": "Hippo-Cows",
+          "qty": 1
+        },
+        {
+          "name": "Saber-Tooth Moose-Lion",
+          "qty": 1
+        },
+        {
+          "name": "Unlucky Cabbage Merchant",
+          "qty": 1
+        },
+        {
+          "name": "The Art of Tea",
+          "qty": 1
+        },
+        {
+          "name": "Rocky Rebuke",
+          "qty": 1
+        },
+        {
+          "name": "Bumi's Feast Lecture",
+          "qty": 1
+        },
+        {
+          "name": "Many Partings",
+          "qty": 1
+        },
+        {
+          "name": "Leaves from the Vine",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-earthbending-1",
+      "name": "Earthbending (1)",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Earthbending (1)“.",
+      "cards": [
+        {
+          "name": "Earth Kingdom General",
+          "qty": 1
+        },
+        {
+          "name": "Earth Kingdom Soldier",
+          "qty": 1
+        },
+        {
+          "name": "Hippo-Cows",
+          "qty": 1
+        },
+        {
+          "name": "Rebellious Captives",
+          "qty": 1
+        },
+        {
+          "name": "Toph, the Blind Bandit",
+          "qty": 1
+        },
+        {
+          "name": "Turtle-Duck",
+          "qty": 1
+        },
+        {
+          "name": "Inspiring Call",
+          "qty": 1
+        },
+        {
+          "name": "Rocky Rebuke",
+          "qty": 1
+        },
+        {
+          "name": "Earthbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Explore",
+          "qty": 1
+        },
+        {
+          "name": "Earthbender Ascension",
+          "qty": 1
+        },
+        {
+          "name": "Rumble Arena",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-earthbending-2",
+      "name": "Earthbending (2)",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Earthbending (2)“.",
+      "cards": [
+        {
+          "name": "Badgermole",
+          "qty": 1
+        },
+        {
+          "name": "Earth Kingdom General",
+          "qty": 1
+        },
+        {
+          "name": "Earth Kingdom Soldier",
+          "qty": 1
+        },
+        {
+          "name": "Frog-Squirrels",
+          "qty": 1
+        },
+        {
+          "name": "Rebellious Captives",
+          "qty": 1
+        },
+        {
+          "name": "Toph, the Blind Bandit",
+          "qty": 1
+        },
+        {
+          "name": "Rocky Rebuke",
+          "qty": 1
+        },
+        {
+          "name": "Earthbending Lesson",
+          "qty": 1
+        },
+        {
+          "name": "Explore",
+          "qty": 1
+        },
+        {
+          "name": "Solid Ground",
+          "qty": 1
+        },
+        {
+          "name": "Tale of Katara and Toph",
+          "qty": 1
+        },
+        {
+          "name": "Rumble Arena",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-earth-kingdom-1",
+      "name": "Earth Kingdom (1)",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Earth Kingdom (1)“.",
+      "cards": [
+        {
+          "name": "Earth Kingdom Soldier",
+          "qty": 1
+        },
+        {
+          "name": "Foggy Swamp Vinebender",
+          "qty": 1
+        },
+        {
+          "name": "Hippo-Cows",
+          "qty": 1
+        },
+        {
+          "name": "Haru, Hidden Talent",
+          "qty": 1
+        },
+        {
+          "name": "Suki, Kyoshi Warrior",
+          "qty": 1
+        },
+        {
+          "name": "Toph, the Blind Bandit",
+          "qty": 1
+        },
+        {
+          "name": "Allies at Last",
+          "qty": 1
+        },
+        {
+          "name": "Stand United",
+          "qty": 1
+        },
+        {
+          "name": "Match the Odds",
+          "qty": 1
+        },
+        {
+          "name": "Descendants' Path",
+          "qty": 1
+        },
+        {
+          "name": "Mechanical Glider",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Battle Fan",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-earth-kingdom-2",
+      "name": "Earth Kingdom (2)",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Earth Kingdom (2)“.",
+      "cards": [
+        {
+          "name": "Earth Kingdom General",
+          "qty": 1
+        },
+        {
+          "name": "Earth Kingdom Soldier",
+          "qty": 1
+        },
+        {
+          "name": "Great Divide Guide",
+          "qty": 1
+        },
+        {
+          "name": "Haru, Hidden Talent",
+          "qty": 1
+        },
+        {
+          "name": "Hippo-Cows",
+          "qty": 1
+        },
+        {
+          "name": "Suki, Kyoshi Warrior",
+          "qty": 1
+        },
+        {
+          "name": "Toph, the Blind Bandit",
+          "qty": 1
+        },
+        {
+          "name": "Walltop Sentries",
+          "qty": 1
+        },
+        {
+          "name": "Allies at Last",
+          "qty": 1
+        },
+        {
+          "name": "Origin of Metalbending",
+          "qty": 1
+        },
+        {
+          "name": "Descendants' Path",
+          "qty": 1
+        },
+        {
+          "name": "Mechanical Glider",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-earth-rumble-1",
+      "name": "Earth Rumble (1)",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Earth Rumble (1)“.",
+      "cards": [
+        {
+          "name": "The Boulder, Ready to Rumble",
+          "qty": 1
+        },
+        {
+          "name": "Earth Rumble Wrestlers",
+          "qty": 1
+        },
+        {
+          "name": "Hippo-Cows",
+          "qty": 1
+        },
+        {
+          "name": "Raucous Audience",
+          "qty": 1
+        },
+        {
+          "name": "Rebellious Captives",
+          "qty": 1
+        },
+        {
+          "name": "Toph, the Blind Bandit",
+          "qty": 1
+        },
+        {
+          "name": "Uncle Iroh",
+          "qty": 1
+        },
+        {
+          "name": "Hog-Monkey Rampage",
+          "qty": 1
+        },
+        {
+          "name": "Pillar Launch",
+          "qty": 1
+        },
+        {
+          "name": "Earth Rumble",
+          "qty": 1
+        },
+        {
+          "name": "Master's Guidance",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Battle Fan",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-earth-rumble-2",
+      "name": "Earth Rumble (2)",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Earth Rumble (2)“.",
+      "cards": [
+        {
+          "name": "Bosco, Just a Bear",
+          "qty": 1
+        },
+        {
+          "name": "The Boulder, Ready to Rumble",
+          "qty": 1
+        },
+        {
+          "name": "The Earth King",
+          "qty": 1
+        },
+        {
+          "name": "Earth Rumble Wrestlers",
+          "qty": 1
+        },
+        {
+          "name": "Frog-Squirrels",
+          "qty": 1
+        },
+        {
+          "name": "Raucous Audience",
+          "qty": 1
+        },
+        {
+          "name": "Uncle Iroh",
+          "qty": 1
+        },
+        {
+          "name": "Allies at Last",
+          "qty": 1
+        },
+        {
+          "name": "Hog-Monkey Rampage",
+          "qty": 1
+        },
+        {
+          "name": "Origin of Metalbending",
+          "qty": 1
+        },
+        {
+          "name": "Master's Guidance",
+          "qty": 1
+        },
+        {
+          "name": "Kyoshi Battle Fan",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-learning-1",
+      "name": "Learning (1)",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Learning (1)“.",
+      "cards": [
+        {
+          "name": "Aang, A Lot to Learn",
+          "qty": 1
+        },
+        {
+          "name": "Guru Pathik",
+          "qty": 1
+        },
+        {
+          "name": "Rebellious Captives",
+          "qty": 1
+        },
+        {
+          "name": "Saber-Tooth Moose-Lion",
+          "qty": 1
+        },
+        {
+          "name": "Sparring Dummy",
+          "qty": 1
+        },
+        {
+          "name": "Walltop Sentries",
+          "qty": 1
+        },
+        {
+          "name": "Origin of Metalbending",
+          "qty": 1
+        },
+        {
+          "name": "Rocky Rebuke",
+          "qty": 1
+        },
+        {
+          "name": "Zuko's Exile",
+          "qty": 1
+        },
+        {
+          "name": "Cracked Earth Technique",
+          "qty": 1
+        },
+        {
+          "name": "Shared Roots",
+          "qty": 1
+        },
+        {
+          "name": "Crystalline Armor",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    },
+    {
+      "id": "avatar-learning-2",
+      "name": "Learning (2)",
+      "group": "G",
+      "colors": [
+        "G"
+      ],
+      "description": "Offizielles Avatar: The Last Airbender Jumpstart-Thema „Learning (2)“.",
+      "cards": [
+        {
+          "name": "Aang, A Lot to Learn",
+          "qty": 1
+        },
+        {
+          "name": "Platypus-Bear",
+          "qty": 1
+        },
+        {
+          "name": "Saber-Tooth Moose-Lion",
+          "qty": 1
+        },
+        {
+          "name": "Sparring Dummy",
+          "qty": 1
+        },
+        {
+          "name": "Uncle Iroh",
+          "qty": 1
+        },
+        {
+          "name": "Walltop Sentries",
+          "qty": 1
+        },
+        {
+          "name": "The Art of Tea",
+          "qty": 1
+        },
+        {
+          "name": "Rocky Rebuke",
+          "qty": 1
+        },
+        {
+          "name": "Zuko's Exile",
+          "qty": 1
+        },
+        {
+          "name": "Cracked Earth Technique",
+          "qty": 1
+        },
+        {
+          "name": "True Ancestry",
+          "qty": 1
+        },
+        {
+          "name": "Master's Guidance",
+          "qty": 1
+        },
+        {
+          "name": "Thriving Grove",
+          "qty": 1
+        }
+      ],
+      "lands": [
+        {
+          "name": "Forest",
+          "qty": 7,
+          "type": "Land"
+        }
+      ]
+    }
+  ]
+}
